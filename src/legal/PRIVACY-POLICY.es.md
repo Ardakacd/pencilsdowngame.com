@@ -1,6 +1,7 @@
 # Política de privacidad: Pencils Down: Exam Proctor
 
 **Fecha de entrada en vigor:** 22 de noviembre de 2026  
+**Última actualización:** 28 de noviembre de 2026  
 **Desarrollador (responsable del tratamiento):** Arda Kabadayı  
 **Contacto:** support@pencilsdowngame.com
 
@@ -10,7 +11,7 @@
   datos.
 - Con su permiso (o, fuera de las regiones indicadas más abajo, hasta que lo desactive), el juego
   envía **estadísticas de uso e informes de fallos, vinculados a un identificador aleatorio de la app** (no a su nombre ni a una cuenta) a Google Firebase. Nos ayudan a
-  corregir errores y a equilibrar el juego.
+  corregir errores y a equilibrar el juego. En Türkiye, por ahora no se envía nada.
 - Las compras las gestionan por completo **Google Play** o el **App Store**. Nunca vemos sus datos
   de pago.
 - Su carrera, sus monedas y su configuración se guardan **en su dispositivo**.
@@ -60,10 +61,12 @@ jugadores en Türkiye, consulte la sección sobre la KVKK más abajo.
 
 ## Su elección (consentimiento y exclusión)
 
-- **En el Espacio Económico Europeo, el Reino Unido, Suiza y Türkiye**, no se recopila nada de lo
-  indicado en la tabla anterior hasta que usted acepte en la tarjeta de privacidad que el juego
-  muestra al iniciarse por primera vez. Lo mismo se aplica si el juego no puede determinar en qué
-  país se encuentra usted, y en iOS por el momento.
+- **En el Espacio Económico Europeo, el Reino Unido y Suiza**, no se recopila nada de lo indicado
+  en la tabla anterior hasta que usted acepte en la tarjeta de privacidad que el juego muestra al
+  iniciarse por primera vez. Lo mismo se aplica si el juego no puede determinar en qué país se
+  encuentra usted, y en iOS por el momento.
+- **En Türkiye**, por ahora no se recopila nada de lo indicado en la tabla anterior ni se envía nada
+  a Google, y el juego no lo pregunta. La opción de Configuración permanece desactivada.
 - **En el resto del mundo**, la recopilación está activada hasta que usted la desactive.
 - **Puede cambiar su respuesta en cualquier momento:** Configuración → Privacidad y términos →
   "Datos de uso y fallos". Al desactivarlo se detiene toda la recopilación de inmediato y se borran
@@ -110,13 +113,12 @@ Contáctenos y le indicaremos cómo encontrarlo.
 - La versión en turco de esta política, <https://pencilsdowngame.com/tr/privacy/>, es nuestro aviso
   informativo (aydınlatma metni) conforme al artículo 10 de la KVKK. El responsable del tratamiento
   es Arda Kabadayı, el desarrollador indicado al principio de esta política.
-- **Base jurídica:** la analítica, los informes de fallos y Remote Config, solo con su
-  consentimiento explícito (art. 5/1), otorgado en la tarjeta de privacidad. El registro de compras
-  que permanece en su dispositivo es necesario para ejecutar la compra (art. 5/2-c).
-- **Transferencia al extranjero:** Google trata los datos en servidores fuera de Türkiye, incluidos
-  los Estados Unidos, conforme a las condiciones de tratamiento de datos de Google. Para los
-  jugadores en Türkiye, no se recopila nada hasta que otorguen su consentimiento explícito en la
-  tarjeta de privacidad.
+- **Base jurídica:** actualmente el juego no recopila datos de analítica, informes de fallos ni
+  datos de Remote Config de los jugadores en Türkiye. El registro de compras que permanece en su
+  dispositivo es necesario para ejecutar la compra (art. 5/2-c).
+- **Transferencia al extranjero:** actualmente no se transfiere al extranjero ningún dato personal
+  de los jugadores en Türkiye. Si esto cambia, primero actualizaremos este aviso, y el juego le
+  pedirá su consentimiento explícito (art. 5/1) antes de recopilar nada.
 - **Sus derechos conforme al art. 11:** saber si sus datos se tratan y solicitar información al
   respecto; conocer la finalidad y si se usan para esa finalidad; conocer a los terceros en Türkiye
   o en el extranjero a quienes se transfieren; obtener su rectificación, eliminación o destrucción,
@@ -128,7 +130,8 @@ Contáctenos y le indicaremos cómo encontrarlo.
   insuficiente o no respondemos a tiempo, puede presentar una reclamación ante la Junta de
   Protección de Datos Personales (Kişisel Verileri Koruma Kurulu) en un plazo de 30 días desde
   nuestra respuesta y, en cualquier caso, de 60 días desde su solicitud.
-- Puede retirar su consentimiento en cualquier momento en Configuración → Privacidad y términos.
+- Cuando el juego le pida su consentimiento, podrá retirarlo en cualquier momento en
+  Configuración → Privacidad y términos.
 
 **Estados Unidos (California y otras leyes estatales de privacidad):**
 

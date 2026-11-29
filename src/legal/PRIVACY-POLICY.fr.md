@@ -1,6 +1,7 @@
 # Politique de confidentialité: Pencils Down: Exam Proctor
 
 **Date d'entrée en vigueur :** 22 novembre 2026  
+**Dernière mise à jour :** 28 novembre 2026  
 **Développeur (responsable du traitement) :** Arda Kabadayı  
 **Contact :** support@pencilsdowngame.com
 
@@ -10,7 +11,8 @@
   partage de vos données.
 - Avec votre autorisation (ou, hors des régions listées ci-dessous, jusqu'à ce que vous le
   désactiviez), le jeu envoie des **statistiques d'utilisation et des rapports de plantage, liés à un identifiant aléatoire de l'application** (et non à votre nom ou à un compte) à
-  Google Firebase. Ils nous aident à corriger des bugs et à équilibrer le jeu.
+  Google Firebase. Ils nous aident à corriger des bugs et à équilibrer le jeu. En Türkiye, rien
+  n'est envoyé pour l'instant.
 - Les achats sont entièrement gérés par **Google Play** ou l'**App Store**. Nous ne voyons jamais vos
   informations de paiement.
 - Votre carrière, vos pièces et vos paramètres sont enregistrés **sur votre appareil**.
@@ -61,10 +63,12 @@ les joueurs en Türkiye, voir la section KVKK ci-dessous.
 
 ## Votre choix (consentement et refus)
 
-- **Dans l'Espace économique européen, au Royaume-Uni, en Suisse et en Türkiye**, rien de ce qui
-  figure dans le tableau ci-dessus n'est collecté tant que vous n'avez pas donné votre accord sur la
-  fiche de confidentialité que le jeu affiche au premier lancement. Il en va de même si le jeu ne
-  peut pas déterminer dans quel pays vous vous trouvez, ainsi que sur iOS à l'heure actuelle.
+- **Dans l'Espace économique européen, au Royaume-Uni et en Suisse**, rien de ce qui figure dans le
+  tableau ci-dessus n'est collecté tant que vous n'avez pas donné votre accord sur la fiche de
+  confidentialité que le jeu affiche au premier lancement. Il en va de même si le jeu ne peut pas
+  déterminer dans quel pays vous vous trouvez, ainsi que sur iOS à l'heure actuelle.
+- **En Türkiye**, rien de ce qui figure dans le tableau ci-dessus n'est collecté ni envoyé à Google
+  pour l'instant, et le jeu ne pose pas la question. L'option des Paramètres reste désactivée.
 - **Partout ailleurs**, la collecte est activée jusqu'à ce que vous la désactiviez.
 - **Vous pouvez changer d'avis à tout moment :** Paramètres → Confidentialité et conditions →
   « Données d'usage et plantages ». La désactivation arrête aussitôt toute collecte et efface les
@@ -112,13 +116,12 @@ votre appareil. Contactez-nous et nous vous expliquerons comment le trouver.
 - La version turque de cette politique, <https://pencilsdowngame.com/tr/privacy/>, constitue notre
   notice d'information (aydınlatma metni) au sens de l'article 10 de la KVKK. Le responsable du
   traitement est Arda Kabadayı, le développeur indiqué en tête de cette politique.
-- **Base juridique :** les statistiques, les rapports de plantage et Remote Config uniquement avec
-  votre consentement explicite (art. 5/1), donné sur la fiche de confidentialité. L'historique
-  d'achats conservé sur votre appareil est nécessaire à l'exécution de l'achat (art. 5/2-c).
-- **Transfert à l'étranger :** Google traite les données sur des serveurs situés hors de Türkiye,
-  notamment aux États-Unis, selon les conditions de traitement des données de Google. Pour les
-  joueurs en Türkiye, rien n'est collecté tant qu'ils n'ont pas donné leur consentement explicite
-  sur la fiche de confidentialité.
+- **Base juridique :** le jeu ne collecte actuellement aucune statistique, aucun rapport de
+  plantage ni aucune donnée Remote Config auprès des joueurs en Türkiye. L'historique d'achats
+  conservé sur votre appareil est nécessaire à l'exécution de l'achat (art. 5/2-c).
+- **Transfert à l'étranger :** aucune donnée personnelle des joueurs en Türkiye n'est actuellement
+  transférée à l'étranger. Si cela change, nous mettrons d'abord à jour cette notice, et le jeu vous
+  demandera votre consentement explicite (art. 5/1) avant toute collecte.
 - **Vos droits au titre de l'art. 11 :** savoir si vos données sont traitées et demander des
   informations à ce sujet ; connaître la finalité du traitement et savoir si elles sont utilisées
   conformément à celle-ci ; connaître les tiers, en Türkiye ou à l'étranger, auxquels elles sont
@@ -130,8 +133,8 @@ votre appareil. Contactez-nous et nous vous expliquerons comment le trouver.
   ne répondons pas à temps, vous pouvez saisir l'Autorité de protection des données personnelles
   (Kişisel Verileri Koruma Kurulu) dans les 30 jours suivant notre réponse, et en tout état de cause
   dans les 60 jours suivant votre demande.
-- Vous pouvez retirer votre consentement à tout moment dans Paramètres → Confidentialité et
-  conditions.
+- Lorsque le jeu vous demandera votre consentement, vous pourrez le retirer à tout moment dans
+  Paramètres → Confidentialité et conditions.
 
 **États-Unis (Californie et autres lois des États sur la vie privée) :**
 

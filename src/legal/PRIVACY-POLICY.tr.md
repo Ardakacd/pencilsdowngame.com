@@ -1,6 +1,7 @@
 # Gizlilik Politikası ve KVKK Aydınlatma Metni: Pencils Down: Exam Proctor
 
 **Yürürlük tarihi:** 22 Kasım 2026  
+**Son güncelleme:** 28 Kasım 2026  
 **Veri sorumlusu (geliştirici):** Arda Kabadayı  
 **İletişim:** support@pencilsdowngame.com
 
@@ -13,8 +14,8 @@ sorumlusu sıfatıyla hazırladığımız aydınlatma metnidir ve oyunun gizlili
   paylaşılmaz.
 - İzninizle (aşağıda sayılan bölgeler dışında ise siz kapatana kadar) oyun, Google Firebase'e
   **rastgele bir uygulama tanımlayıcısına bağlı (adınıza veya bir hesaba değil) kullanım istatistikleri ve çökme raporları**
-  gönderir. Bunlar hataları düzeltmemize ve oyunun
-  dengesini ayarlamamıza yardımcı olur.
+  gönderir. Bunlar hataları düzeltmemize ve oyunun dengesini ayarlamamıza yardımcı olur.
+  Türkiye'de şimdilik hiçbir veri gönderilmez.
 - Satın alımlar tamamen **Google Play** veya **App Store** tarafından yürütülür. Ödeme bilgilerinizi
   hiçbir zaman görmeyiz.
 - Kariyeriniz, altınlarınız ve ayarlarınız **cihazınızda** saklanır.
@@ -67,21 +68,24 @@ kullanmayız.
 
 ## Verilerin toplanma yöntemi ve hukuki sebebi
 
-Tablodaki veriler, oyunun içindeki Firebase yazılımı tarafından otomatik yollarla, elektronik
-ortamda toplanır. Sizden form, hesap veya metin yoluyla veri istenmez.
+Tablodaki veriler, toplandıkları bölgelerde oyunun içindeki Firebase yazılımı tarafından otomatik
+yollarla, elektronik ortamda toplanır. Sizden form, hesap veya metin yoluyla veri istenmez.
 
-- **Analiz, çökme raporları ve Remote Config:** Türkiye'de açık rızanız (KVKK m. 5/1). Oyun, ilk
-  açılışta gösterdiği gizlilik kartında izin vermeden hiçbirini toplamaz. Avrupa Ekonomik Alanı,
-  Birleşik Krallık ve İsviçre'deki oyuncular için de hukuki sebep rızadır (GDPR m. 6/1-a).
+- **Analiz, çökme raporları ve Remote Config:** Oyun şu anda Türkiye'deki oyunculardan analiz,
+  çökme raporu veya Remote Config verisi toplamaz. Avrupa Ekonomik Alanı, Birleşik Krallık ve
+  İsviçre'deki oyuncular için hukuki sebep, ilk açılıştaki gizlilik kartında verilen rızadır
+  (GDPR m. 6/1-a).
 - **Satın alım kaydı:** satın aldığınız şeyi size verebilmek ve geri yükleyebilmek için, bir
   sözleşmenin kurulması veya ifasıyla doğrudan ilgili olması (KVKK m. 5/2-c). Bu kayıt
   cihazınızda tutulur; bize gönderilmez.
 
 ## Seçiminiz (rıza ve vazgeçme)
 
-- **Avrupa Ekonomik Alanı, Birleşik Krallık, İsviçre ve Türkiye'de**, yukarıdaki tabloda yer alan
-  hiçbir veri, oyunun ilk açılışta gösterdiği gizlilik kartında kabul etmeden toplanmaz. Aynı kural,
-  oyun hangi ülkede olduğunuzu belirleyemediğinde ve şu an için iOS'ta da geçerlidir.
+- **Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de**, yukarıdaki tabloda yer alan hiçbir
+  veri, oyunun ilk açılışta gösterdiği gizlilik kartında kabul etmeden toplanmaz. Aynı kural, oyun
+  hangi ülkede olduğunuzu belirleyemediğinde ve şu an için iOS'ta da geçerlidir.
+- **Türkiye'de** ise yukarıdaki tablodaki veriler şimdilik hiç toplanmaz ve Google'a gönderilmez;
+  oyun bunu sormaz. Ayarlar'daki seçenek kapalı kalır.
 - **Diğer her yerde** toplama, siz kapatana kadar açıktır.
 - **Kararınızı istediğiniz zaman değiştirebilirsiniz:** Ayarlar → Gizlilik ve koşullar →
   "Kullanım ve çökme verileri". Kapatmak tüm toplamayı hemen durdurur ve cihazınızda tutulan analiz
@@ -92,14 +96,14 @@ ortamda toplanır. Sizden form, hesap veya metin yoluyla veri istenmez.
 
 ## Verilerin aktarıldığı kişiler ve yurt dışına aktarım
 
-Tablodaki veriler, yalnızca o tablodaki amaçlarla, adımıza veri işleyen sıfatıyla Google'a (Google
-LLC ve Google Ireland Limited ile bunların alt işleyicileri) aktarılır. Firebase verileri, Amerika
-Birleşik Devletleri dahil Türkiye dışındaki sunucularda işleyebilir; bu nedenle verileriniz yurt
-dışına aktarılmış olur.
+Tablodaki veriler, toplandıkları bölgelerde yalnızca o tablodaki amaçlarla, adımıza veri işleyen
+sıfatıyla Google'a (Google LLC ve Google Ireland Limited ile bunların alt işleyicileri) aktarılır.
+Firebase bu verileri, Amerika Birleşik Devletleri dahil oyuncunun bulunduğu ülke dışındaki
+sunucularda işleyebilir.
 
-- **Türkiye'deki oyuncular için:** Google verileri, Google'ın veri işleme koşulları kapsamında,
-  Amerika Birleşik Devletleri dahil Türkiye dışındaki sunucularda işler. Türkiye'deki oyunculardan,
-  gizlilik kartında açık rızalarını vermeden hiçbir veri toplanmaz.
+- **Türkiye'deki oyuncular için:** Türkiye'deki oyuncuların kişisel verileri şu anda yurt dışına
+  aktarılmamaktadır. Bu değişirse önce bu metni güncelleriz ve oyun herhangi bir veri toplamadan
+  önce açık rızanızı ister (KVKK m. 5/1).
 - **Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'deki oyuncular için** aktarım, Google'ın veri
   işleme koşullarındaki standart sözleşme maddelerine dayanır.
 

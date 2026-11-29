@@ -1,6 +1,7 @@
 # Privacy Policy: Pencils Down: Exam Proctor
 
 **Effective date:** November 22, 2026  
+**Last updated:** November 28, 2026  
 **Developer (controller):** Arda Kabadayı  
 **Contact:** support@pencilsdowngame.com
 
@@ -11,7 +12,7 @@
 - With your permission (or, outside the regions listed below, until you turn it off), the game
   sends **usage statistics and crash reports, tied to a random app identifier** (not to your name
   or an account) to Google Firebase. These help us fix bugs
-  and balance the game.
+  and balance the game. In Türkiye, nothing is sent for now.
 - Purchases are handled entirely by **Google Play** or the **App Store**. We never see your payment
   details.
 - Your career, coins and settings are stored **on your device**.
@@ -60,9 +61,11 @@ KVKK section below.
 
 ## Your choice (consent and opt-out)
 
-- **In the European Economic Area, the United Kingdom, Switzerland and Türkiye**, nothing in the
-  table above is collected until you agree on the privacy card the game shows at first launch.
-  The same applies if the game cannot tell which country you are in, and on iOS at present.
+- **In the European Economic Area, the United Kingdom and Switzerland**, nothing in the table
+  above is collected until you agree on the privacy card the game shows at first launch. The same
+  applies if the game cannot tell which country you are in, and on iOS at present.
+- **In Türkiye**, nothing in the table above is collected or sent to Google at all for now, and the
+  game does not ask. The Settings switch stays off.
 - **Everywhere else**, collection is on until you turn it off.
 - **You can change your answer at any time:** Settings → Privacy and terms → "Usage and crash
   data". Turning it off stops all collection at once and clears the analytics data stored on your
@@ -107,12 +110,12 @@ we will tell you how to find it.
 - The Turkish version of this policy, <https://pencilsdowngame.com/tr/privacy/>, is our information
   notice (aydınlatma metni) under Article 10 of the KVKK. The data controller is Arda Kabadayı, the
   developer named at the top of this policy.
-- **Legal basis:** analytics, crash reports and Remote Config only with your explicit consent
-  (Art. 5/1), given on the privacy card. The purchase record that stays on your device is needed to
-  perform the purchase (Art. 5/2-c).
-- **Transfer abroad:** Google processes the data on servers outside Türkiye, including in the United
-  States, under Google's data processing terms. For players in Türkiye, nothing is collected until
-  they give explicit consent on the privacy card.
+- **Legal basis:** the game currently collects no analytics, crash reports or Remote Config data
+  from players in Türkiye. The purchase record that stays on your device is needed to perform the
+  purchase (Art. 5/2-c).
+- **Transfer abroad:** no personal data of players in Türkiye is currently transferred abroad. If
+  this changes, we will update this notice first, and the game will ask for your explicit consent
+  (Art. 5/1) before anything is collected.
 - **Your rights under Art. 11:** to learn whether your data is processed and request information
   about it; to learn the purpose and whether it is used for that purpose; to know the third parties
   in Türkiye or abroad it is transferred to; to have it corrected, deleted or destroyed, and those
@@ -122,7 +125,8 @@ we will tell you how to find it.
   the latest. If we refuse, our answer is insufficient, or we don't answer in time, you can
   complain to the Personal Data Protection Board (Kişisel Verileri Koruma Kurulu) within 30 days of
   our answer, and in any case within 60 days of your application.
-- You can withdraw your consent at any time in Settings → Privacy and terms.
+- Once the game asks for your consent, you can withdraw it at any time in Settings → Privacy and
+  terms.
 
 **United States (California and other state privacy laws):**
 

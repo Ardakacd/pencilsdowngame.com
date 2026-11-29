@@ -1,6 +1,7 @@
 # Política de privacidade: Pencils Down: Exam Proctor
 
 **Data de vigência:** 22 de novembro de 2026  
+**Última atualização:** 28 de novembro de 2026  
 **Desenvolvedor (controlador):** Arda Kabadayı  
 **Contato:** support@pencilsdowngame.com
 
@@ -10,7 +11,7 @@
   dos seus dados.
 - Com a sua permissão (ou, fora das regiões listadas abaixo, até você desativar), o jogo envia
   **estatísticas de uso e relatórios de falhas, vinculados a um identificador aleatório do app** (não ao seu nome nem a uma conta) ao Google Firebase. Eles nos ajudam a
-  corrigir bugs e a equilibrar o jogo.
+  corrigir bugs e a equilibrar o jogo. Na Turquia, por enquanto, nada é enviado.
 - As compras são processadas inteiramente pelo **Google Play** ou pela **App Store**. Nunca vemos
   os seus dados de pagamento.
 - A sua carreira, as suas moedas e as suas configurações ficam salvas **no seu aparelho**.
@@ -61,9 +62,11 @@ jogadores na Turquia, veja a seção sobre a KVKK abaixo.
 
 ## A sua escolha (consentimento e recusa)
 
-- **No Espaço Econômico Europeu, no Reino Unido, na Suíça e na Turquia**, nada da tabela acima é
-  coletado até você concordar no cartão de privacidade que o jogo mostra na primeira abertura.
-  O mesmo vale se o jogo não conseguir identificar em que país você está e, no momento, no iOS.
+- **No Espaço Econômico Europeu, no Reino Unido e na Suíça**, nada da tabela acima é coletado até
+  você concordar no cartão de privacidade que o jogo mostra na primeira abertura. O mesmo vale se o
+  jogo não conseguir identificar em que país você está e, no momento, no iOS.
+- **Na Turquia**, por enquanto nada da tabela acima é coletado nem enviado ao Google, e o jogo não
+  pergunta. A opção nas Configurações fica desativada.
 - **Em todos os outros lugares**, a coleta fica ativada até você desativá-la.
 - **Você pode mudar a sua resposta a qualquer momento:** Configurações → Privacidade e termos →
   "Dados de uso e falhas". Desativar interrompe toda a coleta de uma vez e apaga os dados de análise
@@ -110,12 +113,12 @@ Entre em contato conosco e diremos como encontrá-lo.
 - A versão em turco desta política, <https://pencilsdowngame.com/tr/privacy/>, é o nosso aviso de
   informação (aydınlatma metni) nos termos do artigo 10 da KVKK. O controlador dos dados é Arda
   Kabadayı, o desenvolvedor indicado no início desta política.
-- **Base legal:** análise de dados, relatórios de falhas e Remote Config somente com o seu
-  consentimento explícito (art. 5/1), dado no cartão de privacidade. O registro de compras que fica
-  no seu aparelho é necessário para executar a compra (art. 5/2-c).
-- **Transferência para o exterior:** o Google processa os dados em servidores fora da Turquia,
-  inclusive nos Estados Unidos, nos termos de processamento de dados do Google. Para jogadores na
-  Turquia, nada é coletado até que deem o seu consentimento explícito no cartão de privacidade.
+- **Base legal:** atualmente, o jogo não coleta dados de análise, relatórios de falhas nem dados do
+  Remote Config de jogadores na Turquia. O registro de compras que fica no seu aparelho é necessário
+  para executar a compra (art. 5/2-c).
+- **Transferência para o exterior:** atualmente, nenhum dado pessoal de jogadores na Turquia é
+  transferido para o exterior. Se isso mudar, primeiro atualizaremos este aviso, e o jogo pedirá o
+  seu consentimento explícito (art. 5/1) antes de coletar qualquer coisa.
 - **Os seus direitos nos termos do art. 11:** saber se os seus dados são processados e solicitar
   informações sobre eles; saber a finalidade e se são usados para essa finalidade; conhecer os
   terceiros na Turquia ou no exterior para os quais são transferidos; obter a correção, exclusão ou
@@ -127,7 +130,8 @@ Entre em contato conosco e diremos como encontrá-lo.
   a tempo, você pode apresentar uma reclamação ao Conselho de Proteção de Dados Pessoais (Kişisel
   Verileri Koruma Kurulu) em até 30 dias após a nossa resposta e, em qualquer caso, em até 60 dias
   após a sua solicitação.
-- Você pode retirar o seu consentimento a qualquer momento em Configurações → Privacidade e termos.
+- Quando o jogo pedir o seu consentimento, você poderá retirá-lo a qualquer momento em
+  Configurações → Privacidade e termos.
 
 **Estados Unidos (Califórnia e outras leis estaduais de privacidade):**
 
