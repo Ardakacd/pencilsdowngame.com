@@ -1,6 +1,6 @@
 # Términos de uso: Pencils Down: Exam Proctor
 
-**Fecha de entrada en vigor:** 22 de noviembre de 2026  
+**Fecha de entrada en vigor:** 25 de diciembre de 2026  
 **Desarrollador:** Arda Kabadayı  
 **Contacto:** support@pencilsdowngame.com
 
@@ -76,8 +76,10 @@ Los paquetes de artículos están vinculados a su cuenta de la tienda. Si reinst
 de dispositivo, use **Restaurar compras** en el juego (Configuración → Compras, o Tienda →
 Paquetes) para recuperarlos. Abandonar una carrera no elimina las compras.
 
-Si es menor de edad según la ley del lugar donde vive, pida permiso a su padre, madre o tutor antes
-de comprar algo.
+El juego está hecho para niños a partir de 8 años y sus familias. Toda compra con dinero real la
+confirman Apple o Google, y los padres pueden exigir su aprobación con Ask to Buy (Apple) o con la
+autenticación de compras (Google Play). Si es menor de edad según la ley del lugar donde vive, su
+padre, madre o tutor debe dar su consentimiento a cualquier compra.
 
 ## 5. Cambios en el juego
 

@@ -1,6 +1,6 @@
 # Conditions d'utilisation: Pencils Down: Exam Proctor
 
-**Date d'entrée en vigueur :** 22 novembre 2026  
+**Date d'entrée en vigueur :** 25 décembre 2026  
 **Développeur :** Arda Kabadayı  
 **Contact :** support@pencilsdowngame.com
 
@@ -78,8 +78,10 @@ Les packs d'objets sont liés à votre compte de la boutique. Si vous réinstall
 d'appareil, utilisez **Restaurer les achats** dans le jeu (Paramètres → Achats, ou Boutique → Packs)
 pour les récupérer. Abandonner une carrière ne supprime pas les achats.
 
-Si vous n'avez pas atteint l'âge de la majorité là où vous vivez, demandez l'accord d'un parent ou
-d'un tuteur avant tout achat.
+Le jeu est conçu pour les enfants de 8 ans et plus et leur famille. Chaque achat avec de l'argent
+réel est confirmé par Apple ou Google, et les parents peuvent exiger leur accord avec Ask to Buy
+(Apple) ou l'authentification des achats (Google Play). Si vous n'avez pas atteint l'âge de la
+majorité là où vous vivez, un parent ou un tuteur doit donner son accord pour tout achat.
 
 ## 5. Modifications du jeu
 
