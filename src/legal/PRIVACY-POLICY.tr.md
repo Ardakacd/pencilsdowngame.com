@@ -1,7 +1,6 @@
 # Gizlilik Politikası ve KVKK Aydınlatma Metni: Pencils Down: Exam Proctor
 
-**Yürürlük tarihi:** 22 Kasım 2026  
-**Son güncelleme:** 28 Kasım 2026  
+**Yürürlük tarihi:** 25 Aralık 2026  
 **Veri sorumlusu (geliştirici):** Arda Kabadayı  
 **İletişim:** support@pencilsdowngame.com
 
@@ -10,15 +9,16 @@ sorumlusu sıfatıyla hazırladığımız aydınlatma metnidir ve oyunun gizlili
 
 ## Kısaca
 
-- Hesap, reklam, uygulamalar veya web siteleri arasında takip yoktur; verileriniz satılmaz veya
-  paylaşılmaz.
-- İzninizle (aşağıda sayılan bölgeler dışında ise siz kapatana kadar) oyun, Google Firebase'e
-  **rastgele bir uygulama tanımlayıcısına bağlı (adınıza veya bir hesaba değil) kullanım istatistikleri ve çökme raporları**
-  gönderir. Bunlar hataları düzeltmemize ve oyunun dengesini ayarlamamıza yardımcı olur.
-  Türkiye'de şimdilik hiçbir veri gönderilmez.
-- Satın alımlar tamamen **Google Play** veya **App Store** tarafından yürütülür. Ödeme bilgilerinizi
-  hiçbir zaman görmeyiz.
-- Kariyeriniz, altınlarınız ve ayarlarınız **cihazınızda** saklanır.
+- Pencils Down, 8 yaş ve üzeri çocuklar ve aileleri için yapılmıştır.
+- Hesap, reklam, analiz, sohbet, konum ve takip yoktur. Kimsenin verisini satmayız veya paylaşmayız.
+- Kariyeriniz, altınlarınız ve ayarlarınız **cihazınızda** kalır.
+- Oyun çöker veya bir hatayla karşılaşırsa, hatayı düzeltebilmemiz için bir **çökme raporu**
+  gönderir. Rapor; hatayı ve oyun kodunun neresinde olduğunu, uygulama sürümünü ve işletim
+  sisteminin adını ve sürümünü içerir. Sizi veya cihazınızı tanımlayan hiçbir şey içermez.
+- Satın alımları **Apple** veya **Google** yürütür. Kart bilgilerini hiçbir zaman görmeyiz.
+- Gerçek parayla yapılan her satın alım, Apple'ın veya Google'ın kendi satın alma ekranında (parola,
+  Face ID veya parmak izi) onaylanır. Ebeveynler, Apple'ın "Satın Almak İçin Sor" (Ask to Buy)
+  özelliği veya Google Play'in satın alma kimlik doğrulaması ve Family Link ile onaylarını şart koşabilir.
 
 ## Veri sorumlusu
 
@@ -31,81 +31,54 @@ Oyun, uygulamaya özel depolama alanında şu dosyaları tutar:
 
 - kariyeriniz (ilerlemeniz, altınlarınız, eşyalarınız, mevcut kariyerdeki seçimleriniz) ve bunun
   bir yedeği;
-- tercihleriniz (ses, yazı boyutu, tema, dil ve analiz tercihiniz);
+- tercihleriniz (ses, yazı boyutu, tema ve dil);
 - satın alım kaydınız (bu cihazın satın aldıkları; böylece kariyeri sıfırlamak size bir satın alıma
   mal olmaz ve satın aldığınız altınlar sıfırlamadan sonra da korunur).
 
-Bu dosyaları başka hiçbir uygulama okuyamaz. Oyunu kaldırmak onları siler. "Kariyeri bırak"
-kariyeri siler, satın alımlarınızı silmez.
+Bu dosyaları başka hiçbir uygulama okuyamaz ve bize gönderilmezler. Oyunu kaldırmak onları siler.
+"Kariyeri bırak" kariyeri siler, satın alımlarınızı silmez.
 
 Android'de, açıksa cihazınızın kendi yedeklemesi (Google'ın Otomatik Yedekleme özelliği) bu
 dosyaları Google hesabınıza kopyalayabilir; böylece yeni bir telefonda geri gelebilirler. Bunu
 telefonunuzun ayarlarından siz yönetirsiniz.
 
-## Hangi veriler, kime, hangi amaçla gönderilir
+## Çökme raporları
 
-Oyun, Google LLC (Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de Google Ireland Limited)
-tarafından sağlanan Google Firebase hizmetlerini kullanır.
-**Google, Google Analytics ve Firebase veri işleme koşulları kapsamında adımıza veri işleyen sıfatıyla hareket eder.**
+**Gönderilenler.** Oyun çöktüğünde veya beklenmeyen bir hatayla karşılaştığında, çökme raporlama
+hizmetimiz Sentry'ye bir rapor gönderir. Rapor yalnızca şunları içerir:
 
-| Hizmet | Aldığı veriler | Amaç | Saklama süresi |
-|---|---|---|---|
-| **Google Analytics for Firebase** | <ul><li>Oyun olayları: başlatılan ve bitirilen sınavlar, yapılan eylemler, eğitim adımları, terfiler, kazanılan ve harcanan altınlar (miktar ve sebep), mağaza ziyaretleri ve satın alımlar (ürün ve fiyat).</li><li>Rastgele bir uygulama örneği kimliği.</li><li>Cihaz modeli, işletim sistemi, dil, uygulama sürümü, IP adresinizden çıkarılan yaklaşık konum (ülke veya bölge; IP adresinin kendisi saklanmaz).</li><li>Oturum zamanları.</li></ul> | Oyunun nasıl oynandığını, oyuncuların nerede takıldığını ve oyun ekonomisinin nasıl dengelendiğini anlamak. | 14 ay, sonra silinir |
-| **Firebase Crashlytics** | <ul><li>Çökme ve hata raporları: yığın izleri (stack trace), cihaz modeli, işletim sistemi sürümü, boş bellek ve disk alanı, uygulama sürümü.</li><li>Çökmeden önceki adımların kısa bir kaydı (ekran, sınav numarası, okul, tema).</li><li>Rastgele bir kurulum kimliği.</li></ul> | Çökmeleri bulmak ve düzeltmek. | 90 gün |
-| **Firebase Remote Config** | Rastgele bir kurulum kimliği ve uygulama sürümü. | Birkaç denge değerini (altın paketi büyüklükleri gibi) güncelleme yapmadan ayarlamak. | Yalnızca isteği yanıtlamak için gereken süre |
+- hatayı ve oyun kodunun neresinde olduğunu (dosya adlarıyla, klasör yolları olmadan yığın izi /
+  stack trace);
+- uygulama sürümünü;
+- işletim sisteminin adını ve sürümünü (örneğin "iOS 18.2" veya "Android 14");
+- hatadan önceki son birkaç oyun adımının adını, örneğin "sınav başladı" veya "eğitim adımı
+  tamamlandı". Ayrıntıları asla gönderilmez; satın alımlar, altınlar veya mağaza hakkında hiçbir
+  şey gönderilmez;
+- raporun kendisiyle ilgili teknik bilgiler: ne zaman oluştuğu, bir test sürümünden gelip gelmediği
+  ve raporlama yazılımının sürümü.
 
-**Asla gönderilmeyenler:**
+**Bir raporda asla bulunmayanlar:** adınız veya herhangi birinin adı, bir hesap, reklam kimliği,
+cihaz kimliği veya kurulum kimliği, cihaz modeli veya adı, dil veya saat dilimi, konumunuz, ekran
+görüntüleri, yazılan herhangi bir şey, oyundaki kişilerin adları veya kayıt dosyanız.
 
-- adınız veya e-posta adresiniz;
-- oyundaki kişilerin oluşturulmuş adları;
-- yazdığınız herhangi bir şey;
-- rehberiniz, fotoğraflarınız veya dosyalarınız;
-- kesin konumunuz;
-- reklam kimliği. Oyun reklam kimliği istemez ve reklam içermez.
+**Amaç.** Çökmeleri ve hataları bulup düzeltmek.
 
-Verileri sizi tanımlamak, reklam profili oluşturmak veya tablodakiler dışında herhangi bir amaçla
-kullanmayız.
+**Toplama yöntemi ve hukuki sebep.** Raporlar, oyunun içindeki Sentry yazılımı tarafından otomatik
+yollarla, elektronik ortamda oluşturulur. Hukuki sebep, hataları düzeltme ve oyunu çalışır tutma
+konusundaki meşru menfaatimizdir (KVKK m. 5/2-f; GDPR m. 6/1-f). Rapor kimseyi tanımlamadığı için
+bunun kimsenin gizliliğine etkisi çok azdır.
 
-## Verilerin toplanma yöntemi ve hukuki sebebi
+**IP adresiniz.** İnternet üzerinden kurulan her bağlantıda olduğu gibi, rapor gönderilirken IP
+adresiniz Sentry'nin sunucularına görünür. Sentry'yi IP adreslerini saklamayacak şekilde ayarladık;
+oyun da rapora IP adresi koymaz.
 
-Tablodaki veriler, toplandıkları bölgelerde oyunun içindeki Firebase yazılımı tarafından otomatik
-yollarla, elektronik ortamda toplanır. Sizden form, hesap veya metin yoluyla veri istenmez.
-
-- **Analiz, çökme raporları ve Remote Config:** Oyun şu anda Türkiye'deki oyunculardan analiz,
-  çökme raporu veya Remote Config verisi toplamaz. Avrupa Ekonomik Alanı, Birleşik Krallık ve
-  İsviçre'deki oyuncular için hukuki sebep, ilk açılıştaki gizlilik kartında verilen rızadır
-  (GDPR m. 6/1-a).
-- **Satın alım kaydı:** satın aldığınız şeyi size verebilmek ve geri yükleyebilmek için, bir
-  sözleşmenin kurulması veya ifasıyla doğrudan ilgili olması (KVKK m. 5/2-c). Bu kayıt
-  cihazınızda tutulur; bize gönderilmez.
-
-## Seçiminiz (rıza ve vazgeçme)
-
-- **Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de**, yukarıdaki tabloda yer alan hiçbir
-  veri, oyunun ilk açılışta gösterdiği gizlilik kartında kabul etmeden toplanmaz. Aynı kural, oyun
-  hangi ülkede olduğunuzu belirleyemediğinde ve şu an için iOS'ta da geçerlidir.
-- **Türkiye'de** ise yukarıdaki tablodaki veriler şimdilik hiç toplanmaz ve Google'a gönderilmez;
-  oyun bunu sormaz. Ayarlar'daki seçenek kapalı kalır.
-- **Diğer her yerde** toplama, siz kapatana kadar açıktır.
-- **Kararınızı istediğiniz zaman değiştirebilirsiniz:** Ayarlar → Gizlilik ve koşullar →
-  "Kullanım ve çökme verileri". Kapatmak tüm toplamayı hemen durdurur ve cihazınızda tutulan analiz
-  verilerini temizler. Rızanızı geri almanız, geri almadan önceki işlemenin hukuka uygunluğunu
-  etkilemez.
-- **Daha önce gönderilmiş veriler:** silinmeleri için support@pencilsdowngame.com adresine yazın.
-  Google'dan silmesini isteriz.
+**Saklama süresi.** En fazla 90 gün; sonra otomatik olarak silinir.
 
 ## Verilerin aktarıldığı kişiler ve yurt dışına aktarım
 
-Tablodaki veriler, toplandıkları bölgelerde yalnızca o tablodaki amaçlarla, adımıza veri işleyen
-sıfatıyla Google'a (Google LLC ve Google Ireland Limited ile bunların alt işleyicileri) aktarılır.
-Firebase bu verileri, Amerika Birleşik Devletleri dahil oyuncunun bulunduğu ülke dışındaki
-sunucularda işleyebilir.
-
-- **Türkiye'deki oyuncular için:** Türkiye'deki oyuncuların kişisel verileri şu anda yurt dışına
-  aktarılmamaktadır. Bu değişirse önce bu metni güncelleriz ve oyun herhangi bir veri toplamadan
-  önce açık rızanızı ister (KVKK m. 5/1).
-- **Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'deki oyuncular için** aktarım, Google'ın veri
-  işleme koşullarındaki standart sözleşme maddelerine dayanır.
+Çökme raporları, adımıza veri işleyen sıfatıyla Sentry'ye (Functional Software, Inc.) yurt dışına
+aktarılır ve Amerika Birleşik Devletleri'nde saklanır. AB ve Birleşik Krallık'taki oyuncular için bu
+aktarım, AB Standart Sözleşme Maddelerini içeren Sentry veri işleme sözleşmesi kapsamındadır.
 
 Verileriniz bunun dışında kimseyle paylaşılmaz ve satılmaz. Kanunen yetkili kamu kurum ve
 kuruluşlarının talepleri saklıdır.
@@ -113,28 +86,42 @@ kuruluşlarının talepleri saklıdır.
 ## Satın alımlar
 
 Oyun isteğe bağlı altın paketleri ve ürün paketleri satar. Ürün paketlerinde görünüm ürünleri
-bulunur; ülke paketlerinde ayrıca bir dizi sınav adı da vardır. Bunları satın almak, hakkınızda bize
-yeni bir veri göndermez.
+bulunur; ülke paketlerinde ayrıca bir dizi sınav adı da vardır. Oyunun tamamı hiçbir şey satın
+almadan oynanabilir.
 
-- Ödeme, kendi gizlilik politikaları kapsamında Google Play veya Apple App Store tarafından yürütülür:
-  - Google: <https://policies.google.com/privacy?hl=tr>
-  - Apple: <https://www.apple.com/tr/legal/privacy/>
-- Biz yalnızca bir onay (ürün ve bir işlem kimliği) alırız; bunu satın aldığınız şeyi size vermek ve
-  geri yüklemek için kullanırız.
-- Kart bilgilerinizi, adınızı veya fatura adresinizi almayız.
+- Ödemeyi, kendi gizlilik politikaları kapsamında Apple (App Store) veya Google (Google Play)
+  yürütür: <https://www.apple.com/tr/legal/privacy/> ve <https://policies.google.com/privacy?hl=tr>.
+- Mağazadan yalnızca bir satın alım onayı (ürün ve bir işlem numarası) alırız; oyun bunu
+  cihazınızda, satın aldığınız şeyi size vermek ve geri yüklemek için kullanır. Kendimize ait bir
+  sunucu çalıştırmayız.
+- Kart bilgilerinizi, adınızı, e-posta adresinizi veya fatura adresinizi hiçbir zaman almayız.
+- Gerçek parayla yapılan her satın alım, Apple veya Google tarafından kendi satın alma ekranında
+  onaylanır. Ebeveynler "Satın Almak İçin Sor" (Apple) veya satın alma kimlik doğrulamasını (Google
+  Play) açarak çocuğun onlarsız satın alım yapmasını engelleyebilir. Oyunda kazanılan altınlar
+  gerçek para içermez.
 - Satın aldığınız altınlar cihazınızda saklanır ve kariyeri sıfırlamadan sonra da korunur. Ürün
   paketleri "Satın alımları geri yükle" ile geri getirilebilir; altınlar getirilemez.
+- Satın alım kaydı, satın aldığınızı size verebilmek için bir sözleşmenin ifasıyla doğrudan
+  ilgilidir (KVKK m. 5/2-c) ve cihazınızda kalır; bize gönderilmez.
 
-## Saklama süresi
-
-Gönderilen veriler, yukarıdaki tabloda belirtilen süreler sonunda silinir. Cihazınızdaki dosyalar,
-kariyerinizi bırakana veya oyunu kaldırana kadar cihazınızda kalır.
+Apple ve Google, uygulamalarla ilgili kendi kurulum ve çökme istatistiklerini, kendi gizlilik
+politikaları ve cihazınızdaki ayarlar kapsamında ayrıca toplayabilir.
 
 ## Çocuklar
 
-Oyun 13 yaş ve üzeri için derecelendirilmiştir. 13 yaşından küçük çocuklara yönelik değildir ve
-onlardan bilerek veri toplamayız. Bir çocuğun oyunu toplama açıkken kullandığını düşünüyorsanız bize
-yazın; verileri sileriz.
+Pencils Down, 8 yaş ve üzeri çocuklar ve aileleri için yapılmıştır.
+
+- Çocuklar dahil hiç kimseden bilerek kişisel veri toplamayız. Oyunda hesap, oturum açma, sohbet,
+  diğer oyuncularla bir şey yazma veya paylaşma yolu ve reklam yoktur.
+- Çökme raporları kimseyi tanımlamayacak şekilde hazırlanır ("Çökme raporları" bölümüne bakın).
+- Satın alımları Apple veya Google onaylar; ebeveynler "Satın Almak İçin Sor" (Apple) veya satın
+  alma kimlik doğrulaması ve Family Link (Google Play) ile onaylarını şart koşabilir. Oyunun dışına
+  çıkan bağlantılar yalnızca bu politika, kullanım koşulları ve destek e-postamızdır.
+- Ebeveynler ve veliler her türlü soru veya silme talebi için support@pencilsdowngame.com adresine
+  yazabilir. Bir çocuğu tanımlayan hiçbir veri tutmadığımız için, bulabileceğimiz bir profil veya
+  hesap yoktur. Oyunun yaklaşık ne zaman çöktüğünü, uygulama sürümünü ve işletim sistemini
+  bildirirseniz eşleşen çökme raporlarını sileriz. Çocuğunuzun ilerlemesi yalnızca cihazdadır;
+  oyunu silmek onu da siler.
 
 ## Haklarınız (KVKK m. 11)
 
@@ -151,12 +138,14 @@ KVKK m. 11 uyarınca şu haklara sahipsiniz:
   ortaya çıkmasına itiraz etme (oyunda böyle bir işlem yoktur);
 - kanuna aykırı işleme nedeniyle zarara uğramanız hâlinde zararın giderilmesini talep etme.
 
-Bulunduğunuz yere göre, verilerinizin işlenmesine itiraz etme veya bunu kısıtlama, rızanızı geri
-alma, verilerinizi taşınabilir bir biçimde alma ve bir veri koruma otoritesine şikâyette bulunma
-haklarınız da olabilir.
+Bulunduğunuz yere göre (örneğin AB'de GDPR veya Birleşik Krallık'ta UK GDPR kapsamında),
+verilerinizin işlenmesine itiraz etme veya bunu kısıtlama, verilerinizi taşınabilir bir biçimde
+alma ve bir veri koruma otoritesine şikâyette bulunma haklarınız da vardır.
 
-Hesap tutmadığımız için verilerinizi cihazınızdaki kimlikle tanırız. Bize yazdığınızda bu kimliği
-nasıl bulacağınızı söyleriz.
+Çökme raporları kimseyle ilişkilendirilmediği için çoğu durumda hangi raporların sizin cihazınızdan
+geldiğini bilemeyiz. Yine de bize yazabilirsiniz: sorunun yaklaşık ne zaman olduğunu, uygulama
+sürümünü ve işletim sistemini bildirirseniz eşleşen raporları arar, siler veya ne bulduğumuzu size
+söyleriz.
 
 **Başvuru.** Başvurularınızı, Veri Sorumlusuna Başvuru Usul ve Esasları Hakkında Tebliğ'e uygun
 olarak support@pencilsdowngame.com adresine e-postayla iletebilirsiniz. Başvurunuzu niteliğine göre
@@ -166,20 +155,15 @@ Başvurunuz reddedilirse, verilen cevabı yetersiz bulursanız veya süresinde c
 öğrendiğiniz tarihten itibaren 30 gün ve her hâlde başvuru tarihinden itibaren 60 gün içinde Kişisel
 Verileri Koruma Kurulu'na şikâyette bulunabilirsiniz.
 
-**Amerika Birleşik Devletleri (Kaliforniya ve diğer eyalet gizlilik yasaları):**
-
-- Kişisel bilgileri satmayız ve bağlamlar arası davranışsal reklamcılık için paylaşmayız.
-- Toplanan kategoriler yukarıdaki tabloda listelenmiştir: tanımlayıcılar (rastgele uygulama
-  kimlikleri), internet veya diğer elektronik etkinlik (oyun olayları) ve tanılama verileri.
-- Erişim veya silme talebini support@pencilsdowngame.com adresinden iletebilirsiniz. Bu haklarınızı
-  kullandığınız için size ayrımcılık yapmayız.
-- Toplama, Ayarlar'dan istediğiniz zaman kapatılabilir.
+**Amerika Birleşik Devletleri (COPPA ve eyalet gizlilik yasaları):** 13 yaşından küçük çocuklardan
+bilerek kişisel bilgi toplamayız, kişisel bilgileri satmayız ve reklam amacıyla paylaşmayız. Soru
+veya silme talebi için support@pencilsdowngame.com adresine yazın.
 
 ## Değişiklikler
 
 Bu metindeki değişiklikler, yeni yürürlük tarihiyle <https://pencilsdowngame.com/tr/privacy/>
-adresinde yayımlanır. Bir değişiklik toplanan verileri etkiliyorsa, oyun rıza gereken yerlerde size
-yeniden sorar.
+adresinde yayımlanır. Oyun yeni bir şey toplamaya başlarsa, bunu yapan güncelleme yayımlanmadan önce
+bu metni güncelleriz.
 
 ## İletişim
 

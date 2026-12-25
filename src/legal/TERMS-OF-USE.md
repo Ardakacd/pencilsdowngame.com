@@ -1,6 +1,6 @@
 # Terms of Use: Pencils Down: Exam Proctor
 
-**Effective date:** November 22, 2026  
+**Effective date:** December 25, 2026  
 **Developer:** Arda Kabadayı  
 **Contact:** support@pencilsdowngame.com
 
@@ -72,8 +72,10 @@ Item packs are linked to your store account. If you reinstall the game or move t
 **Restore purchases** in the game (Settings → Purchases, or Shop → Packs) to get them back.
 Abandoning a career doesn't remove purchases.
 
-If you are under the age of majority where you live, ask a parent or guardian before you buy
-anything.
+The game is made for children aged 8 and up and their families. Every purchase with real
+money is confirmed by Apple or Google, and parents can require their approval with Ask to Buy
+(Apple) or purchase authentication (Google Play). If you are under the age of majority
+where you live, a parent or guardian must agree to any purchase.
 
 ## 5. Changes to the game
 
