@@ -28,7 +28,7 @@ Les paiements sont gérés par Apple ou Google. Nous ne voyons jamais les donné
 ## Ce qui reste sur votre appareil
 
 - **Votre carrière** : votre porte d'embarquement, votre réputation, vos pièces, les vols joués, les
-  tenues que vous possédez et portez, les packs achetés, votre carnet de vol et vos badges.
+  looks que vous possédez et portez, les packs achetés, votre journal et vos badges.
 - **Vos vols** : ce que vous avez fait à chaque vol et le temps mis à examiner chaque passager, pour que
   vous puissiez voir vos propres temps.
 - **Vos paramètres** : thème, taille du texte, son, vibrations, réduction des animations, et si vous avez
@@ -76,7 +76,7 @@ maximum.
 
 ## Achats
 
-Le jeu vend des packs de tenues et des packs de pièces. Ils sont purement esthétiques : rien de ce qui
+Le jeu vend des packs de looks et des packs de pièces. Ils sont purement esthétiques : rien de ce qui
 est acheté ne change la façon dont un vol se joue. Les achats se font via l'**App Store d'Apple** (iPhone
 et iPad, avec StoreKit 2 d'Apple) ou **Google Play** (Android, avec Google Play Billing). Le jeu
 communique directement avec Apple ou Google, sans autre service d'achat entre les deux. Les achats sont
@@ -111,7 +111,7 @@ adolescents et des adultes.
 - **Les achats avec de l'argent réel sont confirmés par Apple ou Google**, pas par le jeu : chaque achat
   ouvre la fenêtre de paiement propre à l'App Store ou à Google Play, qui demande le mot de passe du
   compte, Face ID ou l'empreinte digitale, selon la configuration choisie par la famille. Acheter des
-  tenues avec les pièces du jeu ne coûte pas d'argent.
+  looks avec les pièces du jeu ne coûte pas d'argent.
 - Les parents peuvent exiger leur accord pour chaque achat : **Ask to Buy** d'Apple (Partage familial) et
   Temps d'écran, ou Google Family Link et l'authentification des achats de Google Play (« Exiger une
   authentification pour les achats »). Avec Ask to Buy, le jeu indique qu'il attend l'accord d'un adulte,

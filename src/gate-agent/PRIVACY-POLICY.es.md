@@ -26,8 +26,8 @@ Los pagos los gestionan Apple o Google. Nunca vemos los datos de la tarjeta ni d
 
 ## Lo que se queda en su dispositivo
 
-- **Su carrera**: su puerta de embarque, su reputación, sus monedas, los vuelos jugados, los looks que
-  tiene y lleva puestos, los paquetes que compró, su cuaderno de vuelos y sus insignias.
+- **Su carrera**: su puerta de embarque, su reputación, sus monedas, los vuelos jugados, los estilos que
+  tiene y lleva puestos, los paquetes que compró, su bitácora y sus insignias.
 - **Sus vuelos**: lo que hizo en cada vuelo y cuánto tardó en revisar a cada pasajero, para que pueda
   ver sus propios tiempos.
 - **Su configuración**: tema, tamaño del texto, sonido, vibración, movimiento reducido y si ya ha visto el
@@ -75,7 +75,7 @@ como máximo.
 
 ## Compras
 
-El juego vende paquetes de looks y paquetes de monedas. Son solo estéticos: nada de lo que se compra
+El juego vende paquetes de estilos y paquetes de monedas. Son solo estéticos: nada de lo que se compra
 cambia cómo se juega un vuelo. Las compras se hacen a través del **App Store de Apple** (iPhone y iPad,
 con StoreKit 2 de Apple) o de **Google Play** (Android, con Google Play Billing). El juego se comunica
 directamente con Apple o Google, sin ningún otro servicio de compras de por medio. Las compras se rigen
@@ -107,7 +107,7 @@ adultos.
   contienen nada que identifique a una persona o un dispositivo.
 - **Las compras con dinero real las confirman Apple o Google**, no el juego: cada compra abre la propia
   ventana de pago del App Store o de Google Play, que pide la contraseña de la cuenta, Face ID o la huella
-  dactilar, según lo haya configurado la familia. Comprar looks con las monedas del propio juego no cuesta
+  dactilar, según lo haya configurado la familia. Comprar estilos con las monedas del propio juego no cuesta
   dinero.
 - Los padres pueden exigir su aprobación para cada compra: **Ask to Buy** (En familia) y Tiempo de uso de
   Apple, o Google Family Link y la autenticación de compras de Google Play ("Solicitar autenticación para

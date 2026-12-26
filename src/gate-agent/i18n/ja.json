@@ -3,7 +3,7 @@
  "support_desc": "Gate Agent Simulatorのお問い合わせ、購入の復元、データの削除、保護者による購入の承認について。",
  "mail_subject": "Gate Agent Simulator サポート",
  "data_subject": "Gate Agent Simulator データに関するご依頼",
- "contact_note": "回答はメールのみで行います。お使いの端末と、<strong>設定 › このアプリについて</strong>に表示されるゲームのバージョンを添えていただけると助かります。",
+ "contact_note": "回答はメールのみで行います。お使いの端末と、<strong>設定 › 情報</strong>に表示されるゲームのバージョンを添えていただけると助かります。",
  "restore_1": "パックはApp StoreまたはGoogle Playのアカウントに紐づいています。再インストール後や新しい端末では、<strong>ショップ</strong>を開き、<strong>パック</strong>または<strong>コイン</strong>のタブで<strong>復元</strong>をタップしてください。",
  "restore_ios": "<strong>iPhoneとiPad：</strong>「復元」は、ファミリー共有で共有されたパックを含め、お使いのApple Accountが所有するパックをAppleに問い合わせます。",
  "restore_android": "<strong>Android：</strong>「復元」は、お使いのGoogleアカウントが所有するパックをGoogle Playに問い合わせます。ゲームを閉じている間に完了した購入は、次にゲームを開いたときに自動で追加されます。",
