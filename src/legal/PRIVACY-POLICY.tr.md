@@ -9,7 +9,7 @@ sorumlusu sıfatıyla hazırladığımız aydınlatma metnidir ve oyunun gizlili
 
 ## Kısaca
 
-- Pencils Down, 8 yaş ve üzeri çocuklar ve aileleri için yapılmıştır.
+- Pencils Down, 9 yaş ve üzeri çocuklar ve aileleri için yapılmıştır.
 - Hesap, reklam, analiz, sohbet, konum ve takip yoktur. Kimsenin verisini satmayız veya paylaşmayız.
 - Kariyeriniz, altınlarınız ve ayarlarınız **cihazınızda** kalır.
 - Oyun çöker veya bir hatayla karşılaşırsa, hatayı düzeltebilmemiz için bir **çökme raporu**
@@ -27,7 +27,7 @@ support@pencilsdowngame.com
 
 ## Cihazınızda saklananlar
 
-Oyun, uygulamaya özel depolama alanında şu dosyaları tutar:
+Oyun, cihazınızda kendisine ait uygulama klasöründe şu dosyaları tutar:
 
 - kariyeriniz (ilerlemeniz, altınlarınız, eşyalarınız, mevcut kariyerdeki seçimleriniz) ve bunun
   bir yedeği;
@@ -35,7 +35,10 @@ Oyun, uygulamaya özel depolama alanında şu dosyaları tutar:
 - satın alım kaydınız (bu cihazın satın aldıkları; böylece kariyeri sıfırlamak size bir satın alıma
   mal olmaz ve satın aldığınız altınlar sıfırlamadan sonra da korunur).
 
-Bu dosyaları başka hiçbir uygulama okuyamaz ve bize gönderilmezler. Oyunu kaldırmak onları siler.
+Bu dosyalar bize gönderilmez. iPhone ve iPad'de ve yeni Android sürümlerinde diğer uygulamalar bu
+klasörü okuyamaz. Eski Android sürümlerinde (10 ve öncesi), depolama alanınızı okumasına izin
+verdiğiniz bir uygulama veya telefona bağlanan bir bilgisayar bu dosyaları okuyabilir. Oyunu
+kaldırmak onları siler.
 "Kariyeri bırak" kariyeri siler, satın alımlarınızı silmez.
 
 Android'de, açıksa cihazınızın kendi yedeklemesi (Google'ın Otomatik Yedekleme özelliği) bu
@@ -72,7 +75,7 @@ bunun kimsenin gizliliğine etkisi çok azdır.
 adresiniz Sentry'nin sunucularına görünür. Sentry'yi IP adreslerini saklamayacak şekilde ayarladık;
 oyun da rapora IP adresi koymaz.
 
-**Saklama süresi.** En fazla 90 gün; sonra otomatik olarak silinir.
+**Saklama süresi.** En fazla 30 gün; sonra otomatik olarak silinir.
 
 ## Verilerin aktarıldığı kişiler ve yurt dışına aktarım
 
@@ -109,7 +112,7 @@ politikaları ve cihazınızdaki ayarlar kapsamında ayrıca toplayabilir.
 
 ## Çocuklar
 
-Pencils Down, 8 yaş ve üzeri çocuklar ve aileleri için yapılmıştır.
+Pencils Down, 9 yaş ve üzeri çocuklar ve aileleri için yapılmıştır.
 
 - Çocuklar dahil hiç kimseden bilerek kişisel veri toplamayız. Oyunda hesap, oturum açma, sohbet,
   diğer oyuncularla bir şey yazma veya paylaşma yolu ve reklam yoktur.

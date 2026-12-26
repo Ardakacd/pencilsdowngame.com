@@ -76,7 +76,7 @@ Los paquetes de artículos están vinculados a su cuenta de la tienda. Si reinst
 de dispositivo, use **Restaurar compras** en el juego (Configuración → Compras, o Tienda →
 Paquetes) para recuperarlos. Abandonar una carrera no elimina las compras.
 
-El juego está hecho para niños a partir de 8 años y sus familias. Toda compra con dinero real la
+El juego está hecho para niños a partir de 9 años y sus familias. Toda compra con dinero real la
 confirman Apple o Google, y los padres pueden exigir su aprobación con Ask to Buy (Apple) o con la
 autenticación de compras (Google Play). Si es menor de edad según la ley del lugar donde vive, su
 padre, madre o tutor debe dar su consentimiento a cualquier compra.

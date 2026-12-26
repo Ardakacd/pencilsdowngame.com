@@ -6,7 +6,7 @@
 
 ## En bref
 
-- Pencils Down est conçu pour les enfants de 8 ans et plus et leur famille.
+- Pencils Down est conçu pour les enfants de 9 ans et plus et leur famille.
 - Pas de compte, pas de publicité, pas de statistiques d'utilisation, pas de messagerie, pas de
   localisation et pas de pistage. Nous ne vendons ni ne partageons les données de qui que ce soit.
 - Votre carrière, vos pièces et vos paramètres restent **sur votre appareil**.
@@ -21,7 +21,7 @@
 
 ## Ce que le jeu enregistre sur votre appareil
 
-Le jeu conserve ces fichiers dans son stockage privé d'application :
+Le jeu conserve ces fichiers dans son propre dossier d'application, sur votre appareil :
 
 - votre carrière (progression, pièces, objets, choix de la carrière en cours) et une sauvegarde de
   celle-ci ;
@@ -29,8 +29,11 @@ Le jeu conserve ces fichiers dans son stockage privé d'application :
 - votre historique d'achats (ce que cet appareil a acheté, afin qu'une réinitialisation de carrière
   ne vous fasse jamais perdre un achat, et que les pièces achetées survivent à une réinitialisation).
 
-Aucune autre application ne peut les lire, et ils ne nous sont pas envoyés. Désinstaller le jeu les
-supprime. « Abandonner la carrière » supprime la carrière, mais pas vos achats.
+Ils ne nous sont pas envoyés. Sur iPhone et iPad, ainsi que sur les versions récentes d'Android, les
+autres applications ne peuvent pas lire ce dossier. Sur les versions plus anciennes d'Android (10 et
+antérieures), une application que vous avez autorisée à lire votre stockage, ou un ordinateur
+connecté au téléphone, peut être en mesure de lire ces fichiers. Désinstaller le jeu les supprime.
+« Abandonner la carrière » supprime la carrière, mais pas vos achats.
 
 Sur Android, la sauvegarde propre à votre appareil (la sauvegarde automatique de Google, si elle est
 activée) peut copier ces fichiers sur votre compte Google, afin de les récupérer sur un nouveau
@@ -65,7 +68,7 @@ peu d'effet sur la vie privée de quiconque.
 IP aux serveurs de Sentry. Nous avons configuré Sentry pour qu'il ne conserve pas les adresses IP,
 et le jeu n'en inclut aucune dans le rapport.
 
-**Durée de conservation.** Jusqu'à 90 jours, puis suppression automatique.
+**Durée de conservation.** Jusqu'à 30 jours, puis suppression automatique.
 
 **Où.** Sentry (Functional Software, Inc.) traite les rapports pour notre compte en tant que
 sous-traitant et les stocke aux États-Unis. Pour les joueurs de l'UE et du
@@ -100,7 +103,7 @@ votre appareil.
 
 ## Enfants
 
-Pencils Down est conçu pour les enfants de 8 ans et plus et leur famille.
+Pencils Down est conçu pour les enfants de 9 ans et plus et leur famille.
 
 - Nous ne collectons sciemment aucune information personnelle auprès de qui que ce soit, enfants
   compris. Le jeu n'a ni compte, ni connexion, ni messagerie, ni moyen de saisir ou de partager quoi
