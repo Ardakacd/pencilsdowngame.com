@@ -1,0 +1,18 @@
+{
+ "privacy_desc": "O que o Gate Agent Simulator armazena e envia: o progresso fica no seu aparelho; só saem dele relatórios de falhas sem dados extras.",
+ "support_desc": "Contato, restauração de compras, exclusão de dados e aprovação de compras pelos pais no Gate Agent Simulator.",
+ "mail_subject": "Suporte do Gate Agent Simulator",
+ "data_subject": "Pedido sobre dados do Gate Agent Simulator",
+ "contact_note": "Respondemos somente por e-mail. Ajuda informar o seu aparelho e a versão do jogo, que aparece em <strong>Configurações › Sobre</strong>.",
+ "restore_1": "Os pacotes ficam vinculados à sua conta da App Store ou do Google Play. Depois de reinstalar o jogo ou em um aparelho novo, abra a <strong>Loja</strong>, vá até a aba <strong>Pacotes</strong> ou <strong>Moedas</strong> e toque em <strong>Restaurar</strong>.",
+ "restore_ios": "<strong>iPhone e iPad:</strong> Restaurar pede à Apple os pacotes que a sua Conta Apple tem, inclusive os compartilhados pelo Compartilhamento Familiar.",
+ "restore_android": "<strong>Android:</strong> Restaurar pede ao Google Play os pacotes que a sua conta do Google tem. Uma compra concluída enquanto o jogo estava fechado é adicionada sozinha na próxima vez que você o abrir.",
+ "restore_2": "As moedas não são restauradas: elas ficam salvas no seu aparelho, não em uma conta. Um pacote volta sem as moedas de bônus.",
+ "delete_1": "Não há conta, e nada de pessoal sobre você fica guardado em lugar nenhum. A sua carreira, as suas configurações e os seus tempos de voo ficam só no seu aparelho: <strong>apagar o jogo os apaga</strong>.",
+ "delete_2": "Os relatórios de falhas não identificam ninguém e são apagados automaticamente após no máximo 30 dias. Para que sejam excluídos antes, escreva para {mail} informando mais ou menos quando o jogo falhou, o tipo de aparelho e a versão do sistema; vamos excluir os relatórios correspondentes.",
+ "parents_title": "Pais: aprovação de compras",
+ "parents_1": "Toda compra com dinheiro real abre a própria tela de pagamento da Apple ou do Google, que pede a senha da conta, o Face ID ou a impressão digital. As moedas ganhas no jogo não custam dinheiro. Para aprovar você mesmo cada compra:",
+ "parents_apple": "<strong>Apple:</strong> ative o <strong>Ask to Buy</strong> no Compartilhamento Familiar (e o Tempo de Uso, se quiser). O jogo mostra que está esperando um adulto, e o pacote só chega se você aprovar.",
+ "parents_google": "<strong>Google Play:</strong> ative a aprovação de compras no <strong>Family Link</strong> ou, na Play Store, vá em <strong>Configurações › Autenticação › Exigir autenticação para compras</strong>.",
+ "privacy_line": "Como o jogo trata os dados: <a href=\"{privacy}\">Política de privacidade</a>."
+}

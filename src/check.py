@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Checks the built site: internal links and anchors resolve, every page has the required head tags,
-no third-party requests besides Google Fonts, and the home page's first-load weight.
+no third-party requests besides Google Fonts, and the home page's first-load weight. The unlisted Gate Agent
+pages (gate-agent/) may link and hreflang only to each other, and no Pencils Down page may link to them.
 
     python3 src/check.py
 """
@@ -12,6 +13,8 @@ from urllib.parse import urlparse, unquote
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://pencilsdowngame.com"
+GA_PREFIX = "gate-agent" + os.sep
+GA_URL = SITE + "/gate-agent/"
 ALLOWED_EXTERNAL_HOSTS = {"fonts.googleapis.com", "fonts.gstatic.com"}   # for resources, not links
 
 
@@ -99,7 +102,7 @@ def main():
     for p, pg in pages.items():
         rel = os.path.relpath(p, ROOT)
         is404 = rel == "404.html"
-        is_ga = rel.startswith("gate-agent" + os.sep)
+        is_ga = rel.startswith(GA_PREFIX)
         if not pg.title.strip():
             errors.append(f"{rel}: no <title>")
         if not pg.meta.get("description"):
@@ -107,16 +110,19 @@ def main():
         if not pg.lang:
             errors.append(f"{rel}: no html lang")
         if is_ga:
-            # unlisted Gate Agent Simulator pages: English only, no hreflang set, no share image, noindex
+            # unlisted Gate Agent Simulator pages: noindex, no share image, hreflang among Gate Agent pages only
             if not pg.canonical:
                 errors.append(f"{rel}: no canonical")
-            if pg.hreflangs:
-                errors.append(f"{rel}: Gate Agent page has hreflang links")
             if pg.meta.get("robots") != "noindex":
                 errors.append(f"{rel}: Gate Agent page is not noindex")
-            for href in pg.links:
-                if not href.startswith(("mailto:", "http", "#", "../privacy/", "../support/")):
-                    errors.append(f"{rel}: Gate Agent page links outside its pages: {href}")
+            langs = {h for h, _ in pg.hreflangs}
+            if len(langs) != 8 or "x-default" not in langs:
+                errors.append(f"{rel}: hreflang set {sorted(langs)}")
+            for _, url in pg.hreflangs + ([("c", pg.canonical)] if pg.canonical else []):
+                if not url.startswith(GA_URL):
+                    errors.append(f"{rel}: Gate Agent hreflang/canonical outside its pages: {url}")
+            if pg.meta.get("og:image"):
+                errors.append(f"{rel}: Gate Agent page has a share image")
         elif not is404:
             if not pg.canonical:
                 errors.append(f"{rel}: no canonical")
@@ -142,8 +148,20 @@ def main():
             if target and not os.path.exists(target):
                 errors.append(f"{rel}: missing resource {href}")
         for href in pg.links:
+            if href.startswith(SITE + "/") or href in (SITE, "http://pencilsdowngame.com") or "//pencilsdowngame.com" in href:
+                if is_ga and not href.startswith(GA_URL):
+                    errors.append(f"{rel}: Gate Agent page links to a Pencils Down URL: {href}")
+                if not is_ga and "gate-agent" in href:
+                    errors.append(f"{rel}: links to a Gate Agent page: {href}")
             if href.startswith(("mailto:", "http://", "https://")):
                 continue
+            if not href.startswith("#"):
+                t_rel = os.path.relpath(resolve(p, href)[0], ROOT)
+                in_ga = t_rel.startswith(GA_PREFIX)
+                if is_ga and not in_ga:
+                    errors.append(f"{rel}: Gate Agent page links outside its pages: {href}")
+                if not is_ga and in_ga:
+                    errors.append(f"{rel}: links to a Gate Agent page: {href}")
             if href.startswith("/") and not is404:
                 errors.append(f"{rel}: root-absolute link {href} (use relative links)")
             target, frag = resolve(p, href)
@@ -156,6 +174,8 @@ def main():
                     errors.append(f"{rel}: missing anchor {href}")
         # canonical / hreflang targets must exist as built pages
         for _, url in pg.hreflangs + ([("c", pg.canonical)] if pg.canonical else []):
+            if not is_ga and url.startswith(GA_URL):
+                errors.append(f"{rel}: hreflang/canonical points at a Gate Agent page: {url}")
             if not url.startswith(SITE + "/"):
                 errors.append(f"{rel}: bad absolute URL {url}")
                 continue

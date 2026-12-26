@@ -1,0 +1,20 @@
+{
+ "_note": "Gate Agent Simulator page strings (unlisted /gate-agent/ pages). en is the reference; keep keys and {placeholders} identical. Keys missing here fall back to src/i18n/<lang>.json (the shared site strings), then to en.",
+ "translation_notice": "",
+ "privacy_desc": "What Gate Agent Simulator stores and sends: progress stays on your device; only stripped crash reports leave it.",
+ "support_desc": "Contact, restoring purchases, deleting data and parental purchase approval for Gate Agent Simulator.",
+ "mail_subject": "Gate Agent Simulator support",
+ "data_subject": "Gate Agent Simulator data request",
+ "contact_note": "We answer by email only. It helps to include your device and the game version, shown in <strong>Settings › About</strong>.",
+ "restore_1": "Packs are linked to your App Store or Google Play account. After a reinstall or on a new device, open the <strong>Shop</strong>, go to the <strong>Packs</strong> or <strong>Coins</strong> tab and tap <strong>Restore</strong>.",
+ "restore_ios": "<strong>iPhone and iPad:</strong> Restore asks Apple for the packs your Apple Account owns, including packs shared through Family Sharing.",
+ "restore_android": "<strong>Android:</strong> Restore asks Google Play for the packs your Google account owns. A purchase that finished while the game was closed is added by itself the next time you open it.",
+ "restore_2": "Coins are not restored: they are stored on your device, not in an account. A pack comes back without its bonus coins.",
+ "delete_1": "There is no account and nothing personal about you is held anywhere. Your career, settings and flight times are only on your device: <strong>deleting the game deletes them</strong>.",
+ "delete_2": "Crash reports identify no one and are deleted automatically after at most 30 days. To have them deleted sooner, email {mail} with roughly when the game crashed and the kind of device and system version, and we will delete the reports that match.",
+ "parents_title": "Parents: purchase approval",
+ "parents_1": "Every real-money purchase opens Apple's or Google's own payment sheet, which asks for the account's password, Face ID or fingerprint. Coins earned in the game spend no money. To approve every purchase yourself:",
+ "parents_apple": "<strong>Apple:</strong> turn on <strong>Ask to Buy</strong> in Family Sharing (and Screen Time if you want). The game shows that it is waiting for a grown-up, and the pack arrives only if you approve.",
+ "parents_google": "<strong>Google Play:</strong> turn on purchase approval in <strong>Family Link</strong>, or in the Play Store go to <strong>Settings › Authentication › Require authentication for purchases</strong>.",
+ "privacy_line": "How the game handles data: <a href=\"{privacy}\">Privacy Policy</a>."
+}

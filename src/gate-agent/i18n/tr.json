@@ -1,0 +1,19 @@
+{
+ "translation_notice": "Bu metin kolaylık amacıyla yapılmış bir çeviridir; farklılık hâlinde <a href=\"{en_url}\" hreflang=\"en\" lang=\"en\">İngilizce sürüm</a> geçerlidir.",
+ "privacy_desc": "Gate Agent Simulator neyi saklar ve neyi gönderir: ilerlemeniz cihazınızda kalır; cihazdan yalnızca ayıklanmış çökme raporları çıkar.",
+ "support_desc": "Gate Agent Simulator için iletişim, satın alımları geri yükleme, verileri sildirme ve ebeveyn satın alma onayı.",
+ "mail_subject": "Gate Agent Simulator destek",
+ "data_subject": "Gate Agent Simulator veri talebi",
+ "contact_note": "Yalnızca e-postayla yanıt veririz. Cihazınızı ve <strong>Ayarlar › Hakkında</strong> bölümünde gösterilen oyun sürümünü yazarsanız yardımcı olur.",
+ "restore_1": "Paketler App Store veya Google Play hesabınıza bağlıdır. Yeniden yüklemeden sonra veya yeni bir cihazda <strong>Mağaza</strong>'yı açın, <strong>Paketler</strong> veya <strong>Altınlar</strong> sekmesine gidin ve <strong>Geri yükle</strong>'ye dokunun.",
+ "restore_ios": "<strong>iPhone ve iPad:</strong> Geri yükle, Apple Hesabınızın sahip olduğu paketleri, Aile Paylaşımı ile paylaşılanlar dahil, Apple'dan ister.",
+ "restore_android": "<strong>Android:</strong> Geri yükle, Google hesabınızın sahip olduğu paketleri Google Play'den ister. Oyun kapalıyken tamamlanan bir satın alım, oyunu bir sonraki açışınızda kendiliğinden eklenir.",
+ "restore_2": "Altınlar geri yüklenmez: bir hesapta değil, cihazınızda saklanırlar. Bir paket, bonus altınları olmadan geri gelir.",
+ "delete_1": "Hesap yoktur ve sizinle ilgili kişisel hiçbir şey hiçbir yerde tutulmaz. Kariyeriniz, ayarlarınız ve uçuş süreleriniz yalnızca cihazınızdadır: <strong>oyunu silmek onları da siler</strong>.",
+ "delete_2": "Çökme raporları kimseyi tanımlamaz ve en fazla 30 gün sonra otomatik olarak silinir. Daha erken silinmelerini istiyorsanız, oyunun yaklaşık ne zaman çöktüğünü, cihazın türünü ve sistem sürümünü {mail} adresine yazın; eşleşen raporları sileriz.",
+ "parents_title": "Ebeveynler: satın alma onayı",
+ "parents_1": "Gerçek parayla yapılan her satın alım, Apple'ın veya Google'ın kendi ödeme ekranını açar ve bu ekran hesabın parolasını, Face ID'yi veya parmak izini ister. Oyunda kazanılan altınlar hiç para harcatmaz. Her satın alımı kendiniz onaylamak için:",
+ "parents_apple": "<strong>Apple:</strong> Aile Paylaşımı'nda <strong>Satın Almak İçin Sor</strong>'u açın (isterseniz Ekran Süresi'ni de). Oyun bir yetişkini beklediğini gösterir ve paket yalnızca siz onaylarsanız gelir.",
+ "parents_google": "<strong>Google Play:</strong> <strong>Family Link</strong>'te satın alma onayını açın veya Play Store'da <strong>Ayarlar › Kimlik doğrulama › Satın alma işlemleri için kimlik doğrulama gerektir</strong> yolunu izleyin.",
+ "privacy_line": "Oyunun verileri nasıl ele aldığı: <a href=\"{privacy}\">Gizlilik Politikası</a>."
+}

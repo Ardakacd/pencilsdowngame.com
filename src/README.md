@@ -32,11 +32,14 @@ Pages: `/`, `/support/`, `/privacy/`, `/terms/` in every language (`/tr/`, `/es/
 `/pt-br/`, `/ru/` prefixes), plus a multilingual `404.html`. English is the default; there is no
 redirect by browser language.
 
-**Gate Agent Simulator** (the developer's second game) has two unlisted English pages for its store listings:
-`/gate-agent/privacy/` (from `src/gate-agent/PRIVACY-POLICY.md`) and `/gate-agent/support/` (text in `build.py`,
-`ga_support_page`). They use the site's stylesheet with the game's own icon and no Pencils Down header, footer or
-share image, carry `noindex`, and must not be linked from any Pencils Down page or listed in the sitemap;
-`check.py` fails if they are.
+**Gate Agent Simulator** (the developer's second game) has unlisted pages for its store listings:
+`/gate-agent/privacy/` and `/gate-agent/support/` in English (authoritative), and `/gate-agent/<code>/privacy/` and
+`/gate-agent/<code>/support/` for `tr`, `es`, `fr`, `ja`, `pt-br` and `ru` (translations; the policy shows an
+"English version prevails" notice, Turkish included). Policy text: `src/gate-agent/PRIVACY-POLICY.md` and
+`PRIVACY-POLICY.<lang>.md`; page strings: `src/gate-agent/i18n/<lang>.json`, falling back to `src/i18n/<lang>.json`.
+They use the site's stylesheet with the game's own icon and no Pencils Down header, footer or share image, carry
+`noindex`, and link (and hreflang) only to each other. They must not be linked from any Pencils Down page or listed in
+the sitemap or robots.txt; `check.py` fails on any link between Pencils Down and Gate Agent pages.
 
 ## Adding the store links
 

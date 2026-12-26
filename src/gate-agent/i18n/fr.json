@@ -1,0 +1,18 @@
+{
+ "privacy_desc": "Ce que Gate Agent Simulator enregistre et envoie : la progression reste sur votre appareil ; seuls des rapports de plantage épurés en sortent.",
+ "support_desc": "Contact, restauration des achats, suppression des données et accord parental pour les achats dans Gate Agent Simulator.",
+ "mail_subject": "Assistance Gate Agent Simulator",
+ "data_subject": "Demande concernant les données Gate Agent Simulator",
+ "contact_note": "Nous répondons uniquement par e-mail. Indiquez si possible votre appareil et la version du jeu, affichée dans <strong>Paramètres › À propos</strong>.",
+ "restore_1": "Les packs sont liés à votre compte App Store ou Google Play. Après une réinstallation ou sur un nouvel appareil, ouvrez la <strong>Boutique</strong>, allez dans l'onglet <strong>Packs</strong> ou <strong>Pièces</strong> et touchez <strong>Restaurer</strong>.",
+ "restore_ios": "<strong>iPhone et iPad :</strong> Restaurer demande à Apple les packs que possède votre compte Apple, y compris ceux partagés via le Partage familial.",
+ "restore_android": "<strong>Android :</strong> Restaurer demande à Google Play les packs que possède votre compte Google. Un achat finalisé pendant que le jeu était fermé est ajouté automatiquement à la prochaine ouverture.",
+ "restore_2": "Les pièces ne sont pas restaurées : elles sont enregistrées sur votre appareil, pas dans un compte. Un pack revient sans ses pièces bonus.",
+ "delete_1": "Il n'y a pas de compte et rien de personnel à votre sujet n'est conservé nulle part. Votre carrière, vos paramètres et vos temps de vol se trouvent uniquement sur votre appareil : <strong>supprimer le jeu les supprime</strong>.",
+ "delete_2": "Les rapports de plantage n'identifient personne et sont supprimés automatiquement au bout de 30 jours au maximum. Pour les faire supprimer plus tôt, écrivez à {mail} en indiquant à peu près quand le jeu a planté, le type d'appareil et la version du système ; nous supprimerons les rapports correspondants.",
+ "parents_title": "Parents : accord pour les achats",
+ "parents_1": "Chaque achat avec de l'argent réel ouvre la fenêtre de paiement propre à Apple ou à Google, qui demande le mot de passe du compte, Face ID ou l'empreinte digitale. Les pièces gagnées dans le jeu ne coûtent pas d'argent. Pour approuver vous-même chaque achat :",
+ "parents_apple": "<strong>Apple :</strong> activez <strong>Ask to Buy</strong> dans le Partage familial (et Temps d'écran si vous le souhaitez). Le jeu indique qu'il attend l'accord d'un adulte, et le pack n'arrive que si vous l'approuvez.",
+ "parents_google": "<strong>Google Play :</strong> activez l'approbation des achats dans <strong>Family Link</strong>, ou dans le Play Store, allez dans <strong>Paramètres › Authentification › Exiger une authentification pour les achats</strong>.",
+ "privacy_line": "Comment le jeu traite les données : <a href=\"{privacy}\">Politique de confidentialité</a>."
+}

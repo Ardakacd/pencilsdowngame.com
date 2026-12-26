@@ -1,0 +1,18 @@
+{
+ "privacy_desc": "Gate Agent Simulatorが保存・送信するもの：進行状況は端末に残り、端末から送られるのは不要な情報を取り除いたクラッシュレポートだけです。",
+ "support_desc": "Gate Agent Simulatorのお問い合わせ、購入の復元、データの削除、保護者による購入の承認について。",
+ "mail_subject": "Gate Agent Simulator サポート",
+ "data_subject": "Gate Agent Simulator データに関するご依頼",
+ "contact_note": "回答はメールのみで行います。お使いの端末と、<strong>設定 › このアプリについて</strong>に表示されるゲームのバージョンを添えていただけると助かります。",
+ "restore_1": "パックはApp StoreまたはGoogle Playのアカウントに紐づいています。再インストール後や新しい端末では、<strong>ショップ</strong>を開き、<strong>パック</strong>または<strong>コイン</strong>のタブで<strong>復元</strong>をタップしてください。",
+ "restore_ios": "<strong>iPhoneとiPad：</strong>「復元」は、ファミリー共有で共有されたパックを含め、お使いのApple Accountが所有するパックをAppleに問い合わせます。",
+ "restore_android": "<strong>Android：</strong>「復元」は、お使いのGoogleアカウントが所有するパックをGoogle Playに問い合わせます。ゲームを閉じている間に完了した購入は、次にゲームを開いたときに自動で追加されます。",
+ "restore_2": "コインは復元されません。コインはアカウントではなく端末に保存されているためです。パックは、ボーナスコインなしで戻ります。",
+ "delete_1": "アカウントはなく、お客様に関する個人的な情報はどこにも保存されていません。キャリア、設定、フライトのタイムは端末上にのみあり、<strong>ゲームを削除すると消去されます</strong>。",
+ "delete_2": "クラッシュレポートで個人が特定されることはなく、最長30日で自動的に削除されます。それより早く削除をご希望の場合は、ゲームがクラッシュしたおおよその日時、端末の種類、OSのバージョンを添えて{mail}までメールしてください。一致するレポートを削除します。",
+ "parents_title": "保護者の方へ：購入の承認",
+ "parents_1": "実際のお金を使う購入では、毎回AppleまたはGoogle自身の支払い画面が開き、アカウントのパスワード、Face ID、指紋のいずれかが求められます。ゲーム内で獲得したコインではお金はかかりません。すべての購入をご自身で承認するには：",
+ "parents_apple": "<strong>Apple：</strong>ファミリー共有で<strong>Ask to Buy</strong>をオンにしてください（必要に応じてスクリーンタイムも）。ゲームは保護者の承認待ちであることを表示し、承認された場合にのみパックが届きます。",
+ "parents_google": "<strong>Google Play：</strong><strong>Family Link</strong>で購入の承認をオンにするか、Playストアで<strong>設定 › 認証 › 購入時には認証を必要とする</strong>を開いてください。",
+ "privacy_line": "ゲームでのデータの扱いについて：<a href=\"{privacy}\">プライバシーポリシー</a>"
+}

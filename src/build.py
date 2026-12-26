@@ -20,6 +20,7 @@ import os
 import re
 import shutil
 import sys
+import urllib.parse
 
 # ============================================================== configuration
 
@@ -892,14 +893,44 @@ def not_found_page():
 # ============================================================== Gate Agent Simulator (unlisted pages)
 #
 # The developer's second game needs a privacy policy and a support page for the stores. They live at
-# /gate-agent/privacy/ and /gate-agent/support/, in English only (the game ships in English only), with the site's
-# stylesheet but none of Pencils Down's header, navigation, footer, share image or icon. Nothing on the Pencils Down
+# /gate-agent/privacy/ and /gate-agent/support/ (English, authoritative) and /gate-agent/<code>/privacy/ and
+# /gate-agent/<code>/support/ for tr, es, fr, ja, pt-br and ru (translations, with an "English prevails" notice on
+# the policy). They use the site's stylesheet but none of Pencils Down's header, navigation, footer, share image or
+# icon. hreflang and the language switcher link only Gate Agent pages to each other. Nothing on the Pencils Down
 # pages links to them and they are not in the sitemap (check.py enforces both); they carry noindex.
+#
+# Strings: src/gate-agent/i18n/<lang>.json (en is the reference); a key missing there comes from the shared
+# src/i18n/<lang>.json (lang_name, skip, legal_on_page, support_restore_title, …), then from en.
+# Policy: src/gate-agent/PRIVACY-POLICY.md (English) and PRIVACY-POLICY.<lang>.md.
 
 GA_GAME = "Gate Agent Simulator"
 GA_DIR = "gate-agent/"
 GA_SRC = os.path.join(SRC, "gate-agent")
-GA_PAGES = {"privacy": "Privacy Policy", "support": "Support"}
+GA_LANGS = LANG_CODES   # same languages and URL folders as Pencils Down
+GA_PAGE_KEYS = {"privacy": "nav_privacy_long", "support": "nav_support"}
+GA_T = {}
+for code in GA_LANGS:
+    with open(os.path.join(GA_SRC, "i18n", code + ".json"), encoding="utf-8") as f:
+        GA_T[code] = json.load(f)
+
+
+def ga_s(lang, key, **kw):
+    tables = (GA_T[lang], T[lang], GA_T[DEFAULT_LANG], T[DEFAULT_LANG])
+    found = [t[key] for t in tables if key in t]
+    if not found:
+        raise KeyError(key)
+    val = next((v for v in found if v), "")
+    return re.sub(r"\{(\w+)\}", lambda m: str(kw.get(m.group(1), m.group(0))), val)
+
+
+def ga_path(lang, page):
+    return GA_DIR + LANG_DIR[lang] + page + "/"
+
+
+def ga_href(from_lang, lang, page):
+    """Relative link from a Gate Agent page in from_lang to another Gate Agent page."""
+    up = "../" * (1 + (1 if LANG_DIR[from_lang] else 0))
+    return up + LANG_DIR[lang] + page + "/"
 
 
 def ga_icons():
@@ -914,11 +945,28 @@ def ga_icons():
             icon.resize((size, size), Image.LANCZOS).save(out, optimize=True)
 
 
-def ga_document(page, title, desc, body):
-    root = "../../"
-    url = SITE + "/" + GA_DIR + page + "/"
-    links = "".join(f'<li><a href="../{p}/"{" aria-current=\"page\"" if p == page else ""}>{esc(label)}</a></li>'
-                    for p, label in GA_PAGES.items())
+def ga_lang_switcher(lang, page):
+    items = []
+    for code in GA_LANGS:
+        cur = ' aria-current="true"' if code == lang else ""
+        items.append(f'<li><a href="{ga_href(lang, code, page)}" hreflang="{code}" lang="{code}"{cur}>'
+                     f'{esc(T[code]["lang_name"])}{svg(I_CHECK, 16, "i tick") if code == lang else ""}</a></li>')
+    return (f'<details class="lang"><summary aria-label="{esc(ga_s(lang, "lang_label"))}: {esc(T[lang]["lang_name"])}">'
+            f'{svg(I_GLOBE, 18)}<span>{esc(T[lang]["lang_name"])}</span>{svg(I_CHEV, 16, "i chev")}</summary>'
+            f'<ul role="list">{"".join(items)}</ul></details>')
+
+
+def ga_document(lang, page, title, desc, body):
+    root = "../" * (2 + (1 if LANG_DIR[lang] else 0))
+    url = SITE + "/" + ga_path(lang, page)
+    links = "".join(f'<li><a href="{ga_href(lang, lang, p)}"{" aria-current=\"page\"" if p == page else ""}>'
+                    f'{esc(ga_s(lang, key))}</a></li>' for p, key in GA_PAGE_KEYS.items())
+    alternates = [f'<link rel="alternate" hreflang="{c}" href="{SITE}/{ga_path(c, page)}">' for c in GA_LANGS]
+    alternates.append(f'<link rel="alternate" hreflang="x-default" href="{SITE}/{ga_path(DEFAULT_LANG, page)}">')
+    fonts = [] if lang in NO_WEBFONT_LANGS else [
+        '<link rel="preconnect" href="https://fonts.googleapis.com">',
+        '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>',
+        f'<link rel="stylesheet" href="{FONTS_CSS.replace("&", "&amp;")}" referrerpolicy="no-referrer">']
     head = "\n".join([
         '<meta charset="utf-8">',
         '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">',
@@ -933,31 +981,36 @@ def ga_document(page, title, desc, body):
         '<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f5f7fb">',
         '<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#070b16">',
         f'<link rel="canonical" href="{url}">',
+        *alternates,
         '<meta property="og:type" content="article">',
         f'<meta property="og:site_name" content="{esc(GA_GAME)}">',
         f'<meta property="og:title" content="{esc(title)}">',
         f'<meta property="og:description" content="{esc(desc)}">',
         f'<meta property="og:url" content="{url}">',
-        '<meta property="og:locale" content="en_US">',
+        f'<meta property="og:locale" content="{LANG_OG[lang]}">',
         f'<link rel="icon" type="image/png" sizes="32x32" href="{root}assets/gate-agent/icon-32.png">',
         f'<link rel="icon" type="image/png" sizes="96x96" href="{root}assets/gate-agent/icon-96.png">',
         f'<link rel="apple-touch-icon" href="{root}assets/gate-agent/icon-180.png">',
-        '<link rel="preconnect" href="https://fonts.googleapis.com">',
-        '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>',
-        f'<link rel="stylesheet" href="{FONTS_CSS.replace("&", "&amp;")}" referrerpolicy="no-referrer">',
+        *fonts,
         f'<link rel="stylesheet" href="{root}assets/site.css?v={CSS_VERSION}">'])
     brand = (f'<span class="brand"><img class="brand-icon" src="{root}assets/gate-agent/icon-96.png" width="36" height="36" alt="">'
              f'<span class="brand-name">{GA_GAME}</span></span>')
+    langs = "".join(f'<li><a href="{ga_href(lang, c, page)}" hreflang="{c}" lang="{c}"'
+                    f'{" aria-current=\"true\"" if c == lang else ""}>{esc(T[c]["lang_name"])}</a></li>' for c in GA_LANGS)
+    lang_label = esc(ga_s(lang, "lang_label"))
     return f"""<!doctype html>
-<html lang="en" dir="ltr">
+<html lang="{lang}" dir="ltr">
 <head>
 {head}
 </head>
 <body class="page-{'legal' if page == 'privacy' else 'support'}">
-<a class="skip" href="#main">Skip to content</a>
+<a class="skip" href="#main">{esc(ga_s(lang, "skip"))}</a>
 <header class="site-header"><div class="wrap bar">
 {brand}
 <nav class="primary" aria-label="{esc(GA_GAME)}"><ul role="list">{links}</ul></nav>
+<div class="bar-end">
+{ga_lang_switcher(lang, page)}
+</div>
 </div></header>
 <main id="main" tabindex="-1">
 {body}
@@ -966,17 +1019,19 @@ def ga_document(page, title, desc, body):
 <div class="foot-grid">
 <div class="foot-brand"><p class="foot-name"><span>{GA_GAME}</span></p></div>
 <nav aria-label="{esc(GA_GAME)}"><ul role="list">{links}</ul></nav>
-<div><h2 class="foot-h">Contact</h2><p><a class="foot-mail" href="mailto:{EMAIL}">{EMAIL}</a></p></div>
+<nav aria-label="{lang_label}"><h2 class="foot-h">{lang_label}</h2><ul role="list" class="foot-langs">{langs}</ul></nav>
+<div><h2 class="foot-h">{esc(ga_s(lang, "footer_contact"))}</h2><p><a class="foot-mail" href="mailto:{EMAIL}">{EMAIL}</a></p></div>
 </div>
-<p class="legal-line">© {YEAR} {OWNER}. All rights reserved.</p>
+<p class="legal-line">© {YEAR} {OWNER}. {esc(ga_s(lang, "footer_rights"))}</p>
 </div></footer>
 </body>
 </html>
 """
 
 
-def ga_privacy_page():
-    text = open(os.path.join(GA_SRC, "PRIVACY-POLICY.md"), encoding="utf-8").read()
+def ga_privacy_page(lang):
+    name = "PRIVACY-POLICY" + ("" if lang == DEFAULT_LANG else "." + lang) + ".md"
+    text = open(os.path.join(GA_SRC, name), encoding="utf-8").read()
     text = re.sub(r"<!--.*?-->\s*", "", text, flags=re.S)
     blocks = md_parse(text.splitlines(), set())
     h1 = next(b for b in blocks if b[0] == "h1")
@@ -984,76 +1039,65 @@ def ga_privacy_page():
     first_p = rest[0] if rest and rest[0][0] == "p" else None
     if first_p:
         rest = rest[1:]
+    title = ga_s(lang, "nav_privacy_long")
+    notice = ""
+    if lang != DEFAULT_LANG:   # only the English policy is authoritative for Gate Agent, Turkish included
+        notice_text = GA_T[lang].get("translation_notice") or T[lang]["legal_translation_notice"]
+        notice = (f'<p class="notice" role="note">{svg(I_INFO, 20)}<span>'
+                  f'{notice_text.replace("{en_url}", ga_href(lang, DEFAULT_LANG, "privacy"))}</span></p>')
     toc = "".join(f'<li><a href="#{b[2]}">{strip_tags(b[1])}</a></li>' for b in rest if b[0] == "h2")
     meta_p = f'<div class="legal-meta">{first_p[1]}</div>' if first_p else ""
-    body = page_head(None, f'Privacy Policy<span class="h1-game">{GA_GAME}</span>', "", "", "legal-head",
-                     meta_p) + f"""<div class="wrap legal-wrap">
-<aside class="toc" aria-labelledby="toc-t"><h2 id="toc-t">On this page</h2><ol role="list">{toc}</ol>
-<p class="toc-other">Also see: <a href="../support/">Support</a></p></aside>
-<article class="prose" lang="en">
+    body = page_head(None, f'{esc(title)}<span class="h1-game">{GA_GAME}</span>', "", "", "legal-head",
+                     notice + meta_p) + f"""<div class="wrap legal-wrap">
+<aside class="toc" aria-labelledby="toc-t"><h2 id="toc-t">{esc(ga_s(lang, "legal_on_page"))}</h2><ol role="list">{toc}</ol>
+<p class="toc-other">{esc(ga_s(lang, "legal_other_docs"))}: <a href="{ga_href(lang, lang, "support")}">{esc(ga_s(lang, "nav_support"))}</a></p></aside>
+<article class="prose" lang="{lang}">
 {"".join(render_block(b) for b in rest)}
-<p class="top-link"><a href="#main">Back to top ↑</a></p>
+<p class="top-link"><a href="#main">{esc(ga_s(lang, "back_to_top"))} ↑</a></p>
 </article>
 </div>"""
-    return ga_document("privacy", f"Privacy Policy · {GA_GAME}",
-                       f"What {GA_GAME} stores and sends: progress stays on your device; only stripped crash reports leave it.",
-                       body)
+    return ga_document(lang, "privacy", f"{title} · {GA_GAME}", ga_s(lang, "privacy_desc"), body)
 
 
-def ga_support_page():
-    subject = lambda s: s.replace(" ", "%20")
-    mail = f'<a href="mailto:{EMAIL}?subject={subject("Gate Agent Simulator data request")}">{EMAIL}</a>'
+def ga_support_page(lang):
+    s = lambda key, **kw: ga_s(lang, key, **kw)
+    subject = lambda key: urllib.parse.quote(s(key))
+    mail = f'<a href="mailto:{EMAIL}?subject={subject("data_subject")}">{EMAIL}</a>'
+    hl = ga_s(lang, "support_google_hl")
+    g_url = "https://support.google.com/googleplay/answer/2479637" + ("" if hl == "en" else f"?hl={hl}")
 
     def sec(anchor, icon, title, inner):
         return (f'<section class="s-card" id="{anchor}" aria-labelledby="{anchor}-t">'
                 f'<div class="s-ico">{svg(icon, 22)}</div><div class="s-body"><h2 id="{anchor}-t">{esc(title)}</h2>{inner}</div></section>')
 
-    restore = ("<p>Packs are linked to your App Store or Google Play account. After a reinstall or on a new device, "
-               "open the <strong>Shop</strong>, go to the <strong>Packs</strong> or <strong>Coins</strong> tab and tap "
-               "<strong>Restore</strong>.</p><ul>"
-               "<li><strong>iPhone and iPad:</strong> Restore asks Apple for the packs your Apple Account owns, including "
-               "packs shared through Family Sharing.</li>"
-               "<li><strong>Android:</strong> Restore asks Google Play for the packs your Google account owns. A purchase "
-               "that finished while the game was closed is added by itself the next time you open it.</li></ul>"
-               "<p>Coins are not restored: they are stored on your device, not in an account. A pack comes back without "
-               "its bonus coins.</p>")
-    delete = ("<p>There is no account and nothing personal about you is held anywhere. Your career, settings and flight "
-              "times are only on your device: <strong>deleting the game deletes them</strong>.</p>"
-              f"<p>Crash reports identify no one and are deleted automatically after at most 30 days. To have them deleted "
-              f"sooner, email {mail} with roughly when the game crashed and the kind of device and system version, and we "
-              f"will delete the reports that match.</p>")
-    parents = ("<p>Every real-money purchase opens Apple's or Google's own payment sheet, which asks for the account's "
-               "password, Face ID or fingerprint. Coins earned in the game spend no money. To approve every purchase "
-               "yourself:</p><ul>"
-               "<li><strong>Apple:</strong> turn on <strong>Ask to Buy</strong> in Family Sharing (and Screen Time if you "
-               "want). The game shows that it is waiting for a grown-up, and the pack arrives only if you approve.</li>"
-               "<li><strong>Google Play:</strong> turn on purchase approval in <strong>Family Link</strong>, or in the "
-               "Play Store go to <strong>Settings › Authentication › Require authentication for purchases</strong>.</li></ul>")
-    refunds = ("<p>Payments are handled by the store, so refunds are requested there, under its refund policy:</p>"
+    restore = (f'<p>{s("restore_1")}</p><ul><li>{s("restore_ios")}</li><li>{s("restore_android")}</li></ul>'
+               f'<p>{s("restore_2")}</p>')
+    delete = f'<p>{s("delete_1")}</p><p>{s("delete_2", mail=mail)}</p>'
+    parents = f'<p>{s("parents_1")}</p><ul><li>{s("parents_apple")}</li><li>{s("parents_google")}</li></ul>'
+    refunds = (f'<p>{s("support_refunds_1")}</p>'
                '<ul class="links"><li>Apple: <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a></li>'
-               '<li>Google: <a href="https://support.google.com/googleplay/answer/2479637">support.google.com/googleplay</a></li></ul>')
-    body = page_head(None, "Support", "Questions, a bug, a purchase that didn't arrive, or a data request: write to us.",
-                     GA_GAME) + f"""<div class="wrap narrow support">
+               f'<li>Google: <a href="{g_url}">support.google.com/googleplay</a></li></ul>')
+    body = page_head(None, esc(s("support_title")), s("support_lead"), GA_GAME) + f"""<div class="wrap narrow support">
 <div class="contact">
 <div class="contact-main">{svg(I_MAIL, 28, "i big")}
 <p class="email" translate="no">{EMAIL}</p></div>
-<a class="btn" href="mailto:{EMAIL}?subject={subject("Gate Agent Simulator support")}">Send an email{svg(I_ARROW, 18)}</a>
-<p class="contact-note">We answer by email only. It helps to include your device and the game version, shown in <strong>Settings › About</strong>.</p>
+<a class="btn" href="mailto:{EMAIL}?subject={subject("mail_subject")}">{esc(s("support_send"))}{svg(I_ARROW, 18)}</a>
+<p class="contact-note">{s("contact_note")}</p>
 </div>
-{sec("restore", I_RESTORE, "Restore purchases", restore)}
-{sec("delete", I_TRASH, "Delete your data", delete)}
-{sec("parents", I_SHIELD, "Parents: purchase approval", parents)}
-{sec("refunds", I_REFUND, "Refunds", refunds)}
-<p>How the game handles data: <a href="../privacy/">Privacy Policy</a>.</p>
+{sec("restore", I_RESTORE, s("support_restore_title"), restore)}
+{sec("delete", I_TRASH, s("support_delete_title"), delete)}
+{sec("parents", I_SHIELD, s("parents_title"), parents)}
+{sec("refunds", I_REFUND, s("support_refunds_title"), refunds)}
+<p>{s("privacy_line", privacy=ga_href(lang, lang, "privacy"))}</p>
 </div>"""
-    return ga_document("support", f"Support · {GA_GAME}",
-                       f"Contact, restoring purchases, deleting data and parental purchase approval for {GA_GAME}.", body)
+    return ga_document(lang, "support", f'{s("nav_support")} · {GA_GAME}', s("support_desc"), body)
 
 
 def ga_build():
     ga_icons()
-    write(GA_DIR + "privacy/index.html", ga_privacy_page())
-    write(GA_DIR + "support/index.html", ga_support_page())
+    for lang in GA_LANGS:
+        write(ga_path(lang, "privacy") + "index.html", ga_privacy_page(lang))
+        write(ga_path(lang, "support") + "index.html", ga_support_page(lang))
 
 
 # ============================================================== extra files
