@@ -32,6 +32,12 @@ Pages: `/`, `/support/`, `/privacy/`, `/terms/` in every language (`/tr/`, `/es/
 `/pt-br/`, `/ru/` prefixes), plus a multilingual `404.html`. English is the default; there is no
 redirect by browser language.
 
+**Gate Agent Simulator** (the developer's second game) has two unlisted English pages for its store listings:
+`/gate-agent/privacy/` (from `src/gate-agent/PRIVACY-POLICY.md`) and `/gate-agent/support/` (text in `build.py`,
+`ga_support_page`). They use the site's stylesheet with the game's own icon and no Pencils Down header, footer or
+share image, carry `noindex`, and must not be linked from any Pencils Down page or listed in the sitemap;
+`check.py` fails if they are.
+
 ## Adding the store links
 
 In `src/build.py`, set the URLs:

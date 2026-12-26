@@ -889,6 +889,173 @@ def not_found_page():
     return document(ctx, f'{ctx.s("nf_title")} · {GAME}', ctx.s("nf_text"), None, body, "page-404", noindex=True)
 
 
+# ============================================================== Gate Agent Simulator (unlisted pages)
+#
+# The developer's second game needs a privacy policy and a support page for the stores. They live at
+# /gate-agent/privacy/ and /gate-agent/support/, in English only (the game ships in English only), with the site's
+# stylesheet but none of Pencils Down's header, navigation, footer, share image or icon. Nothing on the Pencils Down
+# pages links to them and they are not in the sitemap (check.py enforces both); they carry noindex.
+
+GA_GAME = "Gate Agent Simulator"
+GA_DIR = "gate-agent/"
+GA_SRC = os.path.join(SRC, "gate-agent")
+GA_PAGES = {"privacy": "Privacy Policy", "support": "Support"}
+
+
+def ga_icons():
+    """assets/gate-agent/: the game's app icon for the tab, the home-screen bookmark and the page header."""
+    p = os.path.join(GA_SRC, "app-icon.png")
+    out_dir = os.path.join(OUT, "assets", "gate-agent")
+    os.makedirs(out_dir, exist_ok=True)
+    icon = Image.open(p).convert("RGB")
+    for name, size in (("icon-32.png", 32), ("icon-96.png", 96), ("icon-180.png", 180)):
+        out = os.path.join(out_dir, name)
+        if _stamp([p], out):
+            icon.resize((size, size), Image.LANCZOS).save(out, optimize=True)
+
+
+def ga_document(page, title, desc, body):
+    root = "../../"
+    url = SITE + "/" + GA_DIR + page + "/"
+    links = "".join(f'<li><a href="../{p}/"{" aria-current=\"page\"" if p == page else ""}>{esc(label)}</a></li>'
+                    for p, label in GA_PAGES.items())
+    head = "\n".join([
+        '<meta charset="utf-8">',
+        '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">',
+        f"<title>{esc(title)}</title>",
+        f'<meta name="description" content="{esc(desc)}">',
+        ('<meta http-equiv="Content-Security-Policy" content="default-src \'self\'; script-src \'none\'; '
+         "style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; "
+         "connect-src 'none'; base-uri 'self'; form-action 'none'; object-src 'none'\">"),
+        '<meta name="referrer" content="strict-origin-when-cross-origin">',
+        '<meta name="robots" content="noindex">',
+        '<meta name="color-scheme" content="light dark">',
+        '<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f5f7fb">',
+        '<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#070b16">',
+        f'<link rel="canonical" href="{url}">',
+        '<meta property="og:type" content="article">',
+        f'<meta property="og:site_name" content="{esc(GA_GAME)}">',
+        f'<meta property="og:title" content="{esc(title)}">',
+        f'<meta property="og:description" content="{esc(desc)}">',
+        f'<meta property="og:url" content="{url}">',
+        '<meta property="og:locale" content="en_US">',
+        f'<link rel="icon" type="image/png" sizes="32x32" href="{root}assets/gate-agent/icon-32.png">',
+        f'<link rel="icon" type="image/png" sizes="96x96" href="{root}assets/gate-agent/icon-96.png">',
+        f'<link rel="apple-touch-icon" href="{root}assets/gate-agent/icon-180.png">',
+        '<link rel="preconnect" href="https://fonts.googleapis.com">',
+        '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>',
+        f'<link rel="stylesheet" href="{FONTS_CSS.replace("&", "&amp;")}" referrerpolicy="no-referrer">',
+        f'<link rel="stylesheet" href="{root}assets/site.css?v={CSS_VERSION}">'])
+    brand = (f'<span class="brand"><img class="brand-icon" src="{root}assets/gate-agent/icon-96.png" width="36" height="36" alt="">'
+             f'<span class="brand-name">{GA_GAME}</span></span>')
+    return f"""<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+{head}
+</head>
+<body class="page-{'legal' if page == 'privacy' else 'support'}">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap bar">
+{brand}
+<nav class="primary" aria-label="{esc(GA_GAME)}"><ul role="list">{links}</ul></nav>
+</div></header>
+<main id="main" tabindex="-1">
+{body}
+</main>
+<footer class="site-footer"><div class="wrap">
+<div class="foot-grid">
+<div class="foot-brand"><p class="foot-name"><span>{GA_GAME}</span></p></div>
+<nav aria-label="{esc(GA_GAME)}"><ul role="list">{links}</ul></nav>
+<div><h2 class="foot-h">Contact</h2><p><a class="foot-mail" href="mailto:{EMAIL}">{EMAIL}</a></p></div>
+</div>
+<p class="legal-line">© {YEAR} {OWNER}. All rights reserved.</p>
+</div></footer>
+</body>
+</html>
+"""
+
+
+def ga_privacy_page():
+    text = open(os.path.join(GA_SRC, "PRIVACY-POLICY.md"), encoding="utf-8").read()
+    text = re.sub(r"<!--.*?-->\s*", "", text, flags=re.S)
+    blocks = md_parse(text.splitlines(), set())
+    h1 = next(b for b in blocks if b[0] == "h1")
+    rest = [b for b in blocks if b is not h1]
+    first_p = rest[0] if rest and rest[0][0] == "p" else None
+    if first_p:
+        rest = rest[1:]
+    toc = "".join(f'<li><a href="#{b[2]}">{strip_tags(b[1])}</a></li>' for b in rest if b[0] == "h2")
+    meta_p = f'<div class="legal-meta">{first_p[1]}</div>' if first_p else ""
+    body = page_head(None, f'Privacy Policy<span class="h1-game">{GA_GAME}</span>', "", "", "legal-head",
+                     meta_p) + f"""<div class="wrap legal-wrap">
+<aside class="toc" aria-labelledby="toc-t"><h2 id="toc-t">On this page</h2><ol role="list">{toc}</ol>
+<p class="toc-other">Also see: <a href="../support/">Support</a></p></aside>
+<article class="prose" lang="en">
+{"".join(render_block(b) for b in rest)}
+<p class="top-link"><a href="#main">Back to top ↑</a></p>
+</article>
+</div>"""
+    return ga_document("privacy", f"Privacy Policy · {GA_GAME}",
+                       f"What {GA_GAME} stores and sends: progress stays on your device; only stripped crash reports leave it.",
+                       body)
+
+
+def ga_support_page():
+    subject = lambda s: s.replace(" ", "%20")
+    mail = f'<a href="mailto:{EMAIL}?subject={subject("Gate Agent Simulator data request")}">{EMAIL}</a>'
+
+    def sec(anchor, icon, title, inner):
+        return (f'<section class="s-card" id="{anchor}" aria-labelledby="{anchor}-t">'
+                f'<div class="s-ico">{svg(icon, 22)}</div><div class="s-body"><h2 id="{anchor}-t">{esc(title)}</h2>{inner}</div></section>')
+
+    restore = ("<p>Packs are linked to your App Store or Google Play account. After a reinstall or on a new device, "
+               "open the <strong>Shop</strong>, go to the <strong>Packs</strong> or <strong>Coins</strong> tab and tap "
+               "<strong>Restore</strong>.</p><ul>"
+               "<li><strong>iPhone and iPad:</strong> Restore asks Apple for the packs your Apple Account owns, including "
+               "packs shared through Family Sharing.</li>"
+               "<li><strong>Android:</strong> Restore asks Google Play for the packs your Google account owns. A purchase "
+               "that finished while the game was closed is added by itself the next time you open it.</li></ul>"
+               "<p>Coins are not restored: they are stored on your device, not in an account. A pack comes back without "
+               "its bonus coins.</p>")
+    delete = ("<p>There is no account and nothing personal about you is held anywhere. Your career, settings and flight "
+              "times are only on your device: <strong>deleting the game deletes them</strong>.</p>"
+              f"<p>Crash reports identify no one and are deleted automatically after at most 30 days. To have them deleted "
+              f"sooner, email {mail} with roughly when the game crashed and the kind of device and system version, and we "
+              f"will delete the reports that match.</p>")
+    parents = ("<p>Every real-money purchase opens Apple's or Google's own payment sheet, which asks for the account's "
+               "password, Face ID or fingerprint. Coins earned in the game spend no money. To approve every purchase "
+               "yourself:</p><ul>"
+               "<li><strong>Apple:</strong> turn on <strong>Ask to Buy</strong> in Family Sharing (and Screen Time if you "
+               "want). The game shows that it is waiting for a grown-up, and the pack arrives only if you approve.</li>"
+               "<li><strong>Google Play:</strong> turn on purchase approval in <strong>Family Link</strong>, or in the "
+               "Play Store go to <strong>Settings › Authentication › Require authentication for purchases</strong>.</li></ul>")
+    refunds = ("<p>Payments are handled by the store, so refunds are requested there, under its refund policy:</p>"
+               '<ul class="links"><li>Apple: <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a></li>'
+               '<li>Google: <a href="https://support.google.com/googleplay/answer/2479637">support.google.com/googleplay</a></li></ul>')
+    body = page_head(None, "Support", "Questions, a bug, a purchase that didn't arrive, or a data request: write to us.",
+                     GA_GAME) + f"""<div class="wrap narrow support">
+<div class="contact">
+<div class="contact-main">{svg(I_MAIL, 28, "i big")}
+<p class="email" translate="no">{EMAIL}</p></div>
+<a class="btn" href="mailto:{EMAIL}?subject={subject("Gate Agent Simulator support")}">Send an email{svg(I_ARROW, 18)}</a>
+<p class="contact-note">We answer by email only. It helps to include your device and the game version, shown in <strong>Settings › About</strong>.</p>
+</div>
+{sec("restore", I_RESTORE, "Restore purchases", restore)}
+{sec("delete", I_TRASH, "Delete your data", delete)}
+{sec("parents", I_SHIELD, "Parents: purchase approval", parents)}
+{sec("refunds", I_REFUND, "Refunds", refunds)}
+<p>How the game handles data: <a href="../privacy/">Privacy Policy</a>.</p>
+</div>"""
+    return ga_document("support", f"Support · {GA_GAME}",
+                       f"Contact, restoring purchases, deleting data and parental purchase approval for {GA_GAME}.", body)
+
+
+def ga_build():
+    ga_icons()
+    write(GA_DIR + "privacy/index.html", ga_privacy_page())
+    write(GA_DIR + "support/index.html", ga_support_page())
+
+
 # ============================================================== extra files
 
 def sitemap():
@@ -959,6 +1126,7 @@ def main():
         for page in ("privacy", "terms"):
             write(d + page + "/index.html", legal_page(Ctx(code, page), page))
     write("404.html", not_found_page())
+    ga_build()
     write("sitemap.xml", sitemap())
     write("robots.txt", "User-agent: *\nAllow: /\n\nSitemap: %s/sitemap.xml\n" % SITE)
     write("site.webmanifest", manifest())

@@ -99,13 +99,25 @@ def main():
     for p, pg in pages.items():
         rel = os.path.relpath(p, ROOT)
         is404 = rel == "404.html"
+        is_ga = rel.startswith("gate-agent" + os.sep)
         if not pg.title.strip():
             errors.append(f"{rel}: no <title>")
         if not pg.meta.get("description"):
             errors.append(f"{rel}: no description")
         if not pg.lang:
             errors.append(f"{rel}: no html lang")
-        if not is404:
+        if is_ga:
+            # unlisted Gate Agent Simulator pages: English only, no hreflang set, no share image, noindex
+            if not pg.canonical:
+                errors.append(f"{rel}: no canonical")
+            if pg.hreflangs:
+                errors.append(f"{rel}: Gate Agent page has hreflang links")
+            if pg.meta.get("robots") != "noindex":
+                errors.append(f"{rel}: Gate Agent page is not noindex")
+            for href in pg.links:
+                if not href.startswith(("mailto:", "http", "#", "../privacy/", "../support/")):
+                    errors.append(f"{rel}: Gate Agent page links outside its pages: {href}")
+        elif not is404:
             if not pg.canonical:
                 errors.append(f"{rel}: no canonical")
             langs = {h for h, _ in pg.hreflangs}
@@ -150,6 +162,15 @@ def main():
             t = os.path.join(ROOT, url[len(SITE) + 1:], "index.html")
             if not os.path.exists(t):
                 errors.append(f"{rel}: hreflang/canonical target missing {url}")
+
+    # the Gate Agent pages stay unlisted: no Pencils Down page and not the sitemap may mention them
+    for p, pg in pages.items():
+        rel = os.path.relpath(p, ROOT)
+        if not rel.startswith("gate-agent" + os.sep) and "gate-agent" in open(p, encoding="utf-8").read():
+            errors.append(f"{rel}: mentions gate-agent (those pages must stay unlisted)")
+    for f in ("sitemap.xml", "robots.txt"):
+        if "gate-agent" in open(os.path.join(ROOT, f), encoding="utf-8").read():
+            errors.append(f"{f}: mentions gate-agent (those pages must stay unlisted)")
 
     # first-load weight of the home page (HTML + CSS + eager images, WebP, widest candidate <= 1248px)
     home = os.path.join(ROOT, "index.html")
