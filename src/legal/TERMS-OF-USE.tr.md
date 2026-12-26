@@ -75,7 +75,7 @@ harcanmamış altınlar dahil, oyundan kaldırabiliriz.
 bunları geri almak için oyundaki **Satın alımları geri yükle** seçeneğini (Ayarlar → Satın alımlar
 veya Mağaza → Paketler) kullanın. Kariyeri bırakmak satın alımlarınızı silmez.
 
-Oyun, 8 yaş ve üzeri çocuklar ve aileleri için yapılmıştır. Gerçek parayla yapılan her satın alımı
+Oyun, 9 yaş ve üzeri çocuklar ve aileleri için yapılmıştır. Gerçek parayla yapılan her satın alımı
 Apple veya Google onaylar; ebeveynler "Satın Almak İçin Sor" (Apple) veya satın alma kimlik
 doğrulaması (Google Play) ile onaylarını şart koşabilir. Yaşadığınız yerde reşit
 değilseniz, her satın alım için velinizin veya vasinizin onayı gerekir.

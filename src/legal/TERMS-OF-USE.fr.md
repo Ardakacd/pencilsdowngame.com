@@ -78,7 +78,7 @@ Les packs d'objets sont liés à votre compte de la boutique. Si vous réinstall
 d'appareil, utilisez **Restaurer les achats** dans le jeu (Paramètres → Achats, ou Boutique → Packs)
 pour les récupérer. Abandonner une carrière ne supprime pas les achats.
 
-Le jeu est conçu pour les enfants de 8 ans et plus et leur famille. Chaque achat avec de l'argent
+Le jeu est conçu pour les enfants de 9 ans et plus et leur famille. Chaque achat avec de l'argent
 réel est confirmé par Apple ou Google, et les parents peuvent exiger leur accord avec Ask to Buy
 (Apple) ou l'authentification des achats (Google Play). Si vous n'avez pas atteint l'âge de la
 majorité là où vous vivez, un parent ou un tuteur doit donner son accord pour tout achat.

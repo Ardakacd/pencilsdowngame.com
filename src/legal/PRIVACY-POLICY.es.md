@@ -6,7 +6,7 @@
 
 ## En resumen
 
-- Pencils Down está hecho para niños a partir de 8 años y sus familias.
+- Pencils Down está hecho para niños a partir de 9 años y sus familias.
 - No hay cuentas, ni publicidad, ni analítica, ni chat, ni ubicación, ni seguimiento. No vendemos
   ni compartimos los datos de nadie.
 - Su carrera, sus monedas y su configuración se guardan **en su dispositivo**.
@@ -21,7 +21,7 @@
 
 ## Qué guarda el juego en su dispositivo
 
-El juego guarda estos archivos en el almacenamiento privado de la app:
+El juego guarda estos archivos en su propia carpeta de la app, en su dispositivo:
 
 - su carrera (progreso, monedas, artículos, las decisiones de la carrera actual) y una copia de
   seguridad de ella;
@@ -29,7 +29,10 @@ El juego guarda estos archivos en el almacenamiento privado de la app:
 - su registro de compras (lo que ha comprado este dispositivo, para que reiniciar una carrera nunca
   le cueste una compra y para que las monedas que compró se conserven tras un reinicio).
 
-Ninguna otra app puede leerlos, y no se nos envían. Al desinstalar el juego se eliminan.
+No se nos envían. En iPhone y iPad, y en las versiones recientes de Android, otras apps no pueden
+leer esa carpeta. En versiones antiguas de Android (10 y anteriores), una app a la que usted haya
+permitido leer su almacenamiento, o una computadora conectada al teléfono, podría leer estos
+archivos. Al desinstalar el juego se eliminan.
 "Abandonar carrera" elimina la carrera, pero no sus compras.
 
 En Android, la copia de seguridad de su propio dispositivo (la copia de seguridad automática de
@@ -64,7 +67,7 @@ funcionamiento (art. 6(1)(f) del RGPD y del RGPD del Reino Unido). Como un infor
 IP a los servidores de Sentry. Hemos configurado Sentry para que no guarde direcciones IP, y el
 juego no incluye ninguna en el informe.
 
-**Plazo de conservación.** Hasta 90 días; después se eliminan automáticamente.
+**Plazo de conservación.** Hasta 30 días; después se eliminan automáticamente.
 
 **Dónde.** Sentry (Functional Software, Inc.) trata los informes por cuenta nuestra como encargado
 del tratamiento y los almacena en los Estados Unidos. Para los jugadores de la UE y
@@ -95,7 +98,7 @@ apps, conforme a sus propias políticas de privacidad y a la configuración de s
 
 ## Menores
 
-Pencils Down está hecho para niños a partir de 8 años y sus familias.
+Pencils Down está hecho para niños a partir de 9 años y sus familias.
 
 - No recopilamos a sabiendas información personal de nadie, incluidos los menores. El juego no
   tiene cuentas, ni inicio de sesión, ni chat, ni forma de escribir o compartir nada con otros

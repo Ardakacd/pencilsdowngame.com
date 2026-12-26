@@ -6,7 +6,7 @@
 
 ## The short version
 
-- Pencils Down is made for children aged 8 and up and their families.
+- Pencils Down is made for children aged 9 and up and their families.
 - There are no accounts, no ads, no analytics, no chat, no location and no tracking. We don't sell
   or share anyone's data.
 - Your career, coins and settings stay **on your device**.
@@ -20,14 +20,17 @@
 
 ## What the game stores on your device
 
-The game keeps these files in its private app storage:
+The game keeps these files in its own app folder on your device:
 
 - your career (progress, coins, items, the choices in the current career) and a backup of it;
 - your preferences (sound, text size, theme and language);
 - your purchase record (what this device has bought, so that resetting a career never costs you a
   purchase, and coins you bought survive a reset).
 
-No other app can read them, and they are not sent to us. Uninstalling the game deletes them.
+They are not sent to us. On iPhone and iPad, and on recent Android versions, other apps can't read
+that folder. On older Android versions (10 and earlier), an app you have allowed to read your
+storage, or a computer connected to the phone, may be able to read these files. Uninstalling the
+game deletes them.
 "Abandon career" deletes the career, but not your purchases.
 
 On Android, your device's own backup (Google's Auto Backup, if you have it on) may copy these
@@ -61,7 +64,7 @@ GDPR Art. 6(1)(f)). Because a report identifies no one, this has little effect o
 to Sentry's servers. We have set Sentry not to store IP addresses, and the game does not put one in
 the report.
 
-**Kept for.** Up to 90 days, then deleted automatically.
+**Kept for.** Up to 30 days, then deleted automatically.
 
 **Where.** Sentry (Functional Software, Inc.) processes the reports for us as our data processor
 and stores them in the United States. For players in the EU and the UK, this transfer is covered by
@@ -89,7 +92,7 @@ their own privacy policies and the settings on your device.
 
 ## Children
 
-Pencils Down is made for children aged 8 and up and their families.
+Pencils Down is made for children aged 9 and up and their families.
 
 - We don't knowingly collect personal information from anyone, children included. The game has no
   accounts, no sign-in, no chat, no way to type or share anything with other players, and no ads.
