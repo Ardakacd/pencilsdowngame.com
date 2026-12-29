@@ -1,7 +1,7 @@
 # Gizlilik Politikası ve KVKK Aydınlatma Metni: Pencils Down: Exam Proctor
 
-**Yürürlük tarihi:** 25 Aralık 2026  
-**Veri sorumlusu (geliştirici):** Arda Kabadayı  
+**Yürürlük tarihi:** 28 Aralık 2026  
+**Veri sorumlusu (geliştirici):** pencilsdowngame.com  
 **İletişim:** support@pencilsdowngame.com
 
 Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun (KVKK) 10. maddesi uyarınca veri
@@ -22,7 +22,7 @@ sorumlusu sıfatıyla hazırladığımız aydınlatma metnidir ve oyunun gizlili
 
 ## Veri sorumlusu
 
-Arda Kabadayı  
+pencilsdowngame.com  
 support@pencilsdowngame.com
 
 ## Cihazınızda saklananlar
@@ -170,5 +170,5 @@ bu metni güncelleriz.
 
 ## İletişim
 
-Arda Kabadayı  
+pencilsdowngame.com  
 support@pencilsdowngame.com

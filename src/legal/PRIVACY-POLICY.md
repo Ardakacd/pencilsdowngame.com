@@ -1,7 +1,7 @@
 # Privacy Policy: Pencils Down: Exam Proctor
 
-**Effective date:** December 25, 2026  
-**Developer (controller):** Arda Kabadayı  
+**Effective date:** December 28, 2026  
+**Developer (controller):** pencilsdowngame.com  
 **Contact:** support@pencilsdowngame.com
 
 ## The short version
@@ -136,5 +136,5 @@ before the update that does it is released.
 
 ## Contact
 
-Arda Kabadayı  
+pencilsdowngame.com  
 support@pencilsdowngame.com

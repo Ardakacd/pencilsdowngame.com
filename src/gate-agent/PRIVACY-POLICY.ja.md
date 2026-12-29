@@ -6,9 +6,9 @@
   Japanese paragraphs are kept on one line each (a line break inside a paragraph would show as a space).
 -->
 
-**施行日：** 2026年12月25日  
+**施行日：** 2026年12月28日  
 **アプリ：** Gate Agent Simulator（ホーム画面では「Gate Agent」と表示されます）、アプリID `com.gateagent.app`、App StoreおよびGoogle Playで配信  
-**開発者（管理者）：** Arda Kabadayı  
+**開発者（管理者）：** pencilsdowngame.com  
 **連絡先：** support@pencilsdowngame.com（メールのみ）
 
 ## 概要
@@ -106,5 +106,5 @@ EU、英国、または同様の法律がある地域にお住まいの場合、
 
 ## お問い合わせ
 
-Arda Kabadayı  
+pencilsdowngame.com  
 support@pencilsdowngame.com

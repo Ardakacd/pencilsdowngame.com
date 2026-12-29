@@ -1,7 +1,7 @@
 # プライバシーポリシー: Pencils Down: Exam Proctor
 
-**施行日：** 2026年12月25日  
-**開発者（管理者）：** Arda Kabadayı  
+**施行日：** 2026年12月28日  
+**開発者（管理者）：** pencilsdowngame.com  
 **連絡先：** support@pencilsdowngame.com
 
 ## 概要
@@ -86,5 +86,5 @@ Pencils Downは、9歳以上のお子様とそのご家族のために作られ�
 
 ## お問い合わせ
 
-Arda Kabadayı  
+pencilsdowngame.com  
 support@pencilsdowngame.com

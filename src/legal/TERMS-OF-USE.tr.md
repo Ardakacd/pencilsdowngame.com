@@ -1,10 +1,10 @@
 # Kullanım Koşulları: Pencils Down: Exam Proctor
 
-**Yürürlük tarihi:** 25 Aralık 2026  
-**Geliştirici:** Arda Kabadayı  
+**Yürürlük tarihi:** 28 Aralık 2026  
+**Geliştirici:** pencilsdowngame.com  
 **İletişim:** support@pencilsdowngame.com
 
-Bu koşullar, sizinle Pencils Down: Exam Proctor'ın ("oyun") geliştiricisi Arda Kabadayı ("biz")
+Bu koşullar, sizinle Pencils Down: Exam Proctor'ın ("oyun") geliştiricisi pencilsdowngame.com ("biz")
 arasındaki sözleşmedir. Oyunu yükleyerek veya oynayarak bu koşulları kabul etmiş olursunuz. Kabul
 etmiyorsanız lütfen oyunu kullanmayın.
 
@@ -145,5 +145,5 @@ bulunan eyalet ve federal mahkemeler yetkilidir.
 
 ## 14. İletişim
 
-Arda Kabadayı  
+pencilsdowngame.com  
 support@pencilsdowngame.com

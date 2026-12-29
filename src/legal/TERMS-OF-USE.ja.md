@@ -1,10 +1,10 @@
 # 利用規約: Pencils Down: Exam Proctor
 
-**施行日：** 2026年12月25日  
-**開発者：** Arda Kabadayı  
+**施行日：** 2026年12月28日  
+**開発者：** pencilsdowngame.com  
 **連絡先：** support@pencilsdowngame.com
 
-本規約は、お客様と、Pencils Down: Exam Proctor（以下「本ゲーム」）の開発者であるArda Kabadayı（以下「当方」）との間の合意です。本ゲームをインストールまたはプレイすることにより、お客様は本規約に同意したものとみなされます。同意いただけない場合は、本ゲームを使用しないでください。
+本規約は、お客様と、Pencils Down: Exam Proctor（以下「本ゲーム」）の開発者であるpencilsdowngame.com（以下「当方」）との間の合意です。本ゲームをインストールまたはプレイすることにより、お客様は本規約に同意したものとみなされます。同意いただけない場合は、本ゲームを使用しないでください。
 
 ## 1. ライセンス
 
@@ -98,5 +98,5 @@
 
 ## 14. お問い合わせ
 
-Arda Kabadayı  
+pencilsdowngame.com  
 support@pencilsdowngame.com

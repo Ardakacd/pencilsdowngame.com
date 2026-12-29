@@ -5,9 +5,9 @@
   facts identical to the English text. The page shows a "the English version prevails" notice.
 -->
 
-**Yürürlük tarihi:** 25 Aralık 2026  
+**Yürürlük tarihi:** 28 Aralık 2026  
 **Uygulama:** Gate Agent Simulator (ana ekranınızda "Gate Agent" olarak görünür), uygulama kimliği `com.gateagent.app`, App Store ve Google Play'de  
-**Geliştirici (veri sorumlusu):** Arda Kabadayı  
+**Geliştirici (veri sorumlusu):** pencilsdowngame.com  
 **İletişim:** support@pencilsdowngame.com (yalnızca e-posta)
 
 ## Kısaca
@@ -156,5 +156,5 @@ yayımlamadan önce bu politikayı ve iki mağazadaki gizlilik bilgilerini günc
 
 ## İletişim
 
-Arda Kabadayı  
+pencilsdowngame.com  
 support@pencilsdowngame.com

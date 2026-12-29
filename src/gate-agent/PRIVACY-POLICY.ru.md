@@ -5,9 +5,9 @@
   facts identical to the English text. The page shows a "the English version prevails" notice.
 -->
 
-**Дата вступления в силу:** 25 декабря 2026 г.  
+**Дата вступления в силу:** 28 декабря 2026 г.  
 **Приложение:** Gate Agent Simulator (на главном экране отображается как «Gate Agent»), идентификатор приложения `com.gateagent.app`, в App Store и Google Play  
-**Разработчик (оператор данных):** Arda Kabadayı  
+**Разработчик (оператор данных):** pencilsdowngame.com  
 **Контакты:** support@pencilsdowngame.com (только по электронной почте)
 
 ## Коротко
@@ -159,5 +159,5 @@ support@pencilsdowngame.com. Поскольку игра не собирает �
 
 ## Контакты
 
-Arda Kabadayı  
+pencilsdowngame.com  
 support@pencilsdowngame.com

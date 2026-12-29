@@ -6,9 +6,9 @@
   https://pencilsdowngame.com/gate-agent/privacy/ only: not linked from any Pencils Down page, not in the sitemap.
 -->
 
-**Effective date:** December 25, 2026  
+**Effective date:** December 28, 2026  
 **App:** Gate Agent Simulator (shown as "Gate Agent" on your home screen), app id `com.gateagent.app`, on the App Store and Google Play  
-**Developer (controller):** Arda Kabadayı  
+**Developer (controller):** pencilsdowngame.com  
 **Contact:** support@pencilsdowngame.com (email only)
 
 ## The short version
@@ -149,5 +149,5 @@ before releasing the update that does it.
 
 ## Contact
 
-Arda Kabadayı  
+pencilsdowngame.com  
 support@pencilsdowngame.com

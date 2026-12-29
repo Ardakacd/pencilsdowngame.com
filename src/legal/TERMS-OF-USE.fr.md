@@ -1,10 +1,10 @@
 # Conditions d'utilisation: Pencils Down: Exam Proctor
 
-**Date d'entrée en vigueur :** 25 décembre 2026  
-**Développeur :** Arda Kabadayı  
+**Date d'entrée en vigueur :** 28 décembre 2026  
+**Développeur :** pencilsdowngame.com  
 **Contact :** support@pencilsdowngame.com
 
-Les présentes conditions constituent un accord entre vous et Arda Kabadayı (« nous »), le
+Les présentes conditions constituent un accord entre vous et pencilsdowngame.com (« nous »), le
 développeur de Pencils Down: Exam Proctor (« le jeu »). En installant le jeu ou en y jouant, vous
 les acceptez. Si vous ne les acceptez pas, merci de ne pas utiliser le jeu.
 
@@ -155,5 +155,5 @@ dans l'État de New York, sont compétents, sous réserve de la section 9.
 
 ## 14. Contact
 
-Arda Kabadayı  
+pencilsdowngame.com  
 support@pencilsdowngame.com

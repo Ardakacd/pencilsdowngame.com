@@ -5,9 +5,9 @@
   facts identical to the English text. The page shows a "the English version prevails" notice.
 -->
 
-**Fecha de entrada en vigor:** 25 de diciembre de 2026  
+**Fecha de entrada en vigor:** 28 de diciembre de 2026  
 **App:** Gate Agent Simulator (aparece como "Gate Agent" en su pantalla de inicio), identificador de la app `com.gateagent.app`, en el App Store y Google Play  
-**Desarrollador (responsable del tratamiento):** Arda Kabadayı  
+**Desarrollador (responsable del tratamiento):** pencilsdowngame.com  
 **Contacto:** support@pencilsdowngame.com (solo por correo electrónico)
 
 ## En resumen
@@ -169,5 +169,5 @@ actualización que lo haga.
 
 ## Contacto
 
-Arda Kabadayı  
+pencilsdowngame.com  
 support@pencilsdowngame.com

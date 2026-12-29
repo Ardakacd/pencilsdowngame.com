@@ -1,10 +1,10 @@
 # Términos de uso: Pencils Down: Exam Proctor
 
-**Fecha de entrada en vigor:** 25 de diciembre de 2026  
-**Desarrollador:** Arda Kabadayı  
+**Fecha de entrada en vigor:** 28 de diciembre de 2026  
+**Desarrollador:** pencilsdowngame.com  
 **Contacto:** support@pencilsdowngame.com
 
-Estos términos constituyen un acuerdo entre usted y Arda Kabadayı ("nosotros"), el desarrollador de
+Estos términos constituyen un acuerdo entre usted y pencilsdowngame.com ("nosotros"), el desarrollador de
 Pencils Down: Exam Proctor ("el juego"). Al instalar o jugar el juego, usted los acepta. Si no los
 acepta, le pedimos que no use el juego.
 
@@ -151,5 +151,5 @@ Nueva York, Nueva York, son competentes, sin perjuicio de lo dispuesto en la sec
 
 ## 14. Contacto
 
-Arda Kabadayı  
+pencilsdowngame.com  
 support@pencilsdowngame.com

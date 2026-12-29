@@ -1,7 +1,7 @@
 # Политика конфиденциальности: Pencils Down: Exam Proctor
 
-**Дата вступления в силу:** 25 декабря 2026 г.  
-**Разработчик (оператор данных):** Arda Kabadayı  
+**Дата вступления в силу:** 28 декабря 2026 г.  
+**Разработчик (оператор данных):** pencilsdowngame.com  
 **Контакты:** support@pencilsdowngame.com
 
 ## Коротко
@@ -144,5 +144,5 @@ metni) согласно статье 10 KVKK и разъясняет ваши п
 
 ## Контакты
 
-Arda Kabadayı  
+pencilsdowngame.com  
 support@pencilsdowngame.com

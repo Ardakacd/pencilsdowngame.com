@@ -28,7 +28,7 @@ SITE = "https://pencilsdowngame.com"
 GAME = "Pencils Down: Exam Proctor"
 WORDMARK = "Pencils Down"
 EMAIL = "support@pencilsdowngame.com"
-OWNER = "Arda Kabadayı"
+OWNER = "pencilsdowngame.com"
 YEAR = "2026"
 
 # Store links. Leave None while the game is not live: the buttons render as "Coming soon".
@@ -799,7 +799,7 @@ def home_page(ctx, screens):
     ld = {"@context": "https://schema.org", "@type": "VideoGame", "name": GAME, "url": page_url(ctx.lang, "home"),
           "description": strip_tags(s("meta_home_desc")), "inLanguage": LANG_CODES, "genre": "Simulation",
           "gamePlatform": ["Android", "iOS"], "image": SITE + "/assets/og/og-%s.jpg" % ctx.lang.lower(),
-          "author": {"@type": "Person", "name": OWNER}, "publisher": {"@type": "Person", "name": OWNER}}
+          "author": {"@type": "Organization", "name": OWNER}, "publisher": {"@type": "Organization", "name": OWNER}}
     extra = '<script type="application/ld+json">%s</script>' % json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")
     body = hero + features + screens_html + faq + cta
     return document(ctx, s("meta_home_title"), strip_tags(s("meta_home_desc")), "home", body, "page-home", extra_head=extra)

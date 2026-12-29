@@ -1,7 +1,7 @@
 # Política de privacidad: Pencils Down: Exam Proctor
 
-**Fecha de entrada en vigor:** 25 de diciembre de 2026  
-**Desarrollador (responsable del tratamiento):** Arda Kabadayı  
+**Fecha de entrada en vigor:** 28 de diciembre de 2026  
+**Desarrollador (responsable del tratamiento):** pencilsdowngame.com  
 **Contacto:** support@pencilsdowngame.com
 
 ## En resumen
@@ -147,5 +147,5 @@ actualizaremos esta política antes de que se publique la actualización que lo 
 
 ## Contacto
 
-Arda Kabadayı  
+pencilsdowngame.com  
 support@pencilsdowngame.com

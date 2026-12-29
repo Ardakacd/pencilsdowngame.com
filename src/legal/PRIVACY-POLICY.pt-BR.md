@@ -1,7 +1,7 @@
 # Política de privacidade: Pencils Down: Exam Proctor
 
-**Data de vigência:** 25 de dezembro de 2026  
-**Desenvolvedor (controlador):** Arda Kabadayı  
+**Data de vigência:** 28 de dezembro de 2026  
+**Desenvolvedor (controlador):** pencilsdowngame.com  
 **Contato:** support@pencilsdowngame.com
 
 ## Em resumo
@@ -148,5 +148,5 @@ política antes do lançamento da atualização que fizer isso.
 
 ## Contato
 
-Arda Kabadayı  
+pencilsdowngame.com  
 support@pencilsdowngame.com
