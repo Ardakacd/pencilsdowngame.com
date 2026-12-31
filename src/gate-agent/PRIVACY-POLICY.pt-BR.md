@@ -5,7 +5,7 @@
   the facts identical to the English text. The page shows a "the English version prevails" notice.
 -->
 
-**Data de vigência:** 28 de dezembro de 2026  
+**Data de vigência:** 31 de dezembro de 2026  
 **App:** Gate Agent Simulator (aparece como "Gate Agent" na sua tela inicial), ID do app `com.gateagent.app`, na App Store e no Google Play  
 **Desenvolvedor (controlador):** pencilsdowngame.com  
 **Contato:** support@pencilsdowngame.com (somente por e-mail)
@@ -30,8 +30,8 @@ Os pagamentos são processados pela Apple ou pelo Google. Nunca vemos os dados d
   tem e usa, os pacotes que comprou, o seu diário de voos e as suas insígnias.
 - **Os seus voos**: o que você fez em cada voo e quanto tempo levou para avaliar cada passageiro, para que
   você possa ver os seus próprios tempos.
-- **As suas configurações**: tema, tamanho do texto, som, vibração, movimento reduzido e se você já viu o
-  tutorial.
+- **As suas configurações**: tema, idioma, volume do som de fundo, volume dos efeitos sonoros, vibração e se você
+  já viu o tutorial e a introdução do jogo.
 - **Recibos de compra**: os identificadores das compras que o jogo já adicionou à sua carreira, para que
   uma compra nunca seja adicionada duas vezes.
 
@@ -48,7 +48,8 @@ meio do **Sentry**, um serviço de relatórios de falhas. Um relatório contém 
 - a versão do jogo;
 - o nome e a versão do sistema operacional;
 - uma lista curta, nas palavras do próprio jogo, do que o jogo estava fazendo logo antes (por exemplo,
-  "tela Loja" ou o voo de qual portão estava sendo jogado), para que possamos reproduzir o problema;
+  "tela Loja", ou de qual portão era o voo que estava aberto e o número que o jogo usou para criar esse
+  voo), para que possamos reproduzir o problema;
 - detalhes técnicos sobre o próprio relatório: quando ocorreu, se veio de uma versão de teste e a versão
   do software de relatórios.
 

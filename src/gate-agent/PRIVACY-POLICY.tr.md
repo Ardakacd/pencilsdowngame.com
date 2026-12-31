@@ -5,7 +5,7 @@
   facts identical to the English text. The page shows a "the English version prevails" notice.
 -->
 
-**Yürürlük tarihi:** 28 Aralık 2026  
+**Yürürlük tarihi:** 31 Aralık 2026  
 **Uygulama:** Gate Agent Simulator (ana ekranınızda "Gate Agent" olarak görünür), uygulama kimliği `com.gateagent.app`, App Store ve Google Play'de  
 **Geliştirici (veri sorumlusu):** pencilsdowngame.com  
 **İletişim:** support@pencilsdowngame.com (yalnızca e-posta)
@@ -28,7 +28,8 @@ sağlayıcımız da IP adreslerini saklamayacak şekilde ayarlanmıştır.
   görünümler, satın aldığınız paketler, uçuş defteriniz ve rozetleriniz.
 - **Uçuşlarınız**: her uçuşta ne yaptığınız ve her yolcuyu ne kadar sürede incelediğiniz; böylece kendi
   sürelerinizi görebilirsiniz.
-- **Ayarlarınız**: tema, yazı boyutu, ses, titreşim, azaltılmış hareket ve eğitimi görüp görmediğiniz.
+- **Ayarlarınız**: tema, dil, arka plan sesinin düzeyi, ses efektlerinin düzeyi, titreşim ile eğitimi ve oyunun
+  tanıtımını görüp görmediğiniz.
 - **Satın alım makbuzları**: oyunun kariyerinize zaten eklediği satın alımların kimlikleri; böylece bir
   satın alım hiçbir zaman iki kez eklenmez.
 
@@ -44,7 +45,8 @@ Oyun çöker veya kodunda bir hatayla karşılaşırsa, çökme raporlama hizmet
 - oyunun sürümünü;
 - işletim sisteminin adını ve sürümünü;
 - sorunu yeniden oluşturabilmemiz için, oyunun hemen öncesinde ne yaptığını oyunun kendi sözcükleriyle
-  anlatan kısa bir liste (örneğin "Mağaza ekranı" veya hangi kapının uçuşunun oynandığı);
+  anlatan kısa bir liste (örneğin "Mağaza ekranı" veya hangi kapının uçuşunun açık olduğu ve
+  oyunun o uçuşu oluşturmak için kullandığı sayı);
 - raporun kendisiyle ilgili teknik bilgiler: ne zaman oluştuğu, bir test sürümünden gelip gelmediği ve
   raporlama yazılımının sürümü.
 

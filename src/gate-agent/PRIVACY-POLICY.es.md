@@ -5,7 +5,7 @@
   facts identical to the English text. The page shows a "the English version prevails" notice.
 -->
 
-**Fecha de entrada en vigor:** 28 de diciembre de 2026  
+**Fecha de entrada en vigor:** 31 de diciembre de 2026  
 **App:** Gate Agent Simulator (aparece como "Gate Agent" en su pantalla de inicio), identificador de la app `com.gateagent.app`, en el App Store y Google Play  
 **Desarrollador (responsable del tratamiento):** pencilsdowngame.com  
 **Contacto:** support@pencilsdowngame.com (solo por correo electrónico)
@@ -30,8 +30,8 @@ Los pagos los gestionan Apple o Google. Nunca vemos los datos de la tarjeta ni d
   tiene y lleva puestos, los paquetes que compró, su bitácora y sus insignias.
 - **Sus vuelos**: lo que hizo en cada vuelo y cuánto tardó en revisar a cada pasajero, para que pueda
   ver sus propios tiempos.
-- **Su configuración**: tema, tamaño del texto, sonido, vibración, movimiento reducido y si ya ha visto el
-  tutorial.
+- **Su configuración**: tema, idioma, volumen del sonido de fondo, volumen de los efectos de sonido, vibración
+  y si ya ha visto el tutorial y la introducción del juego.
 - **Recibos de compra**: los identificadores de las compras que el juego ya ha añadido a su carrera, para
   que una compra nunca se añada dos veces.
 
@@ -48,8 +48,8 @@ Si el juego falla o encuentra un error en su código, puede enviarnos un informe
 - la versión del juego;
 - el nombre y la versión del sistema operativo;
 - una lista breve, con las propias palabras del juego, de lo que el juego estaba haciendo justo antes
-  (por ejemplo, "pantalla Tienda" o qué vuelo de qué puerta se estaba jugando), para que podamos
-  reproducir el problema;
+  (por ejemplo, "pantalla Tienda", o de qué puerta era el vuelo que estaba abierto y el número que el juego
+  usó para crear ese vuelo), para que podamos reproducir el problema;
 - datos técnicos sobre el propio informe: cuándo se produjo, si procede de una versión de prueba y la
   versión del software de informes.
 

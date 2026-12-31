@@ -6,7 +6,7 @@
   https://pencilsdowngame.com/gate-agent/privacy/ only: not linked from any Pencils Down page, not in the sitemap.
 -->
 
-**Effective date:** December 28, 2026  
+**Effective date:** December 31, 2026  
 **App:** Gate Agent Simulator (shown as "Gate Agent" on your home screen), app id `com.gateagent.app`, on the App Store and Google Play  
 **Developer (controller):** pencilsdowngame.com  
 **Contact:** support@pencilsdowngame.com (email only)
@@ -29,7 +29,8 @@ Payments are handled by Apple or Google. We never see card or account details.
   your logbook and badges.
 - **Your flights**: what you did in each flight and how long you took to read each passenger, so you can see your
   own times.
-- **Your settings**: theme, text size, sound, haptics, reduced motion, and whether you have seen the tutorial.
+- **Your settings**: theme, language, background sound volume, sound effect volume, vibration, and whether you have seen
+  the tutorial and the game's introduction.
 - **Purchase receipts**: the identifiers of purchases the game has already added to your career, so that a purchase
   is never added twice.
 
@@ -44,8 +45,8 @@ crash-reporting service. A report contains only:
 - the error and where in the game's code it happened (the "stack trace");
 - the game's version;
 - the operating system's name and version;
-- a short list, in the game's own words, of what the game was doing just before (for example "screen Shop" or which
-  gate's flight was being played), so that we can reproduce the problem;
+- a short list, in the game's own words, of what the game was doing just before (for example "screen Shop", or which
+  gate's flight was open and the number the game used to make that flight), so that we can reproduce the problem;
 - technical details about the report itself: when it happened, whether it came from a test build, and the version
   of the reporting software.
 
