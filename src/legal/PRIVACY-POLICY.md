@@ -1,12 +1,12 @@
 # Privacy Policy: Pencils Down: Exam Proctor
 
-**Effective date:** December 28, 2026  
+**Effective date:** December 31, 2026  
 **Developer (controller):** pencilsdowngame.com  
 **Contact:** support@pencilsdowngame.com
 
 ## The short version
 
-- Pencils Down is made for children aged 9 and up and their families.
+- Pencils Down is a game for players aged 9 and up, children and adults alike.
 - There are no accounts, no ads, no analytics, no chat, no location and no tracking. We don't sell
   or share anyone's data.
 - Your career, coins and settings stay **on your device**.
@@ -23,7 +23,7 @@
 The game keeps these files in its own app folder on your device:
 
 - your career (progress, coins, items, the choices in the current career) and a backup of it;
-- your preferences (sound, text size, theme and language);
+- your preferences (sound, theme, language and exam names);
 - your purchase record (what this device has bought, so that resetting a career never costs you a
   purchase, and coins you bought survive a reset).
 
@@ -92,7 +92,7 @@ their own privacy policies and the settings on your device.
 
 ## Children
 
-Pencils Down is made for children aged 9 and up and their families.
+Pencils Down is a game for players aged 9 and up, children and adults alike.
 
 - We don't knowingly collect personal information from anyone, children included. The game has no
   accounts, no sign-in, no chat, no way to type or share anything with other players, and no ads.

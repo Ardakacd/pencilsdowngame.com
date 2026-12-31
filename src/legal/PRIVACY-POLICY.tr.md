@@ -1,6 +1,6 @@
 # Gizlilik Politikası ve KVKK Aydınlatma Metni: Pencils Down: Exam Proctor
 
-**Yürürlük tarihi:** 28 Aralık 2026  
+**Yürürlük tarihi:** 31 Aralık 2026  
 **Veri sorumlusu (geliştirici):** pencilsdowngame.com  
 **İletişim:** support@pencilsdowngame.com
 
@@ -9,7 +9,7 @@ sorumlusu sıfatıyla hazırladığımız aydınlatma metnidir ve oyunun gizlili
 
 ## Kısaca
 
-- Pencils Down, 9 yaş ve üzeri çocuklar ve aileleri için yapılmıştır.
+- Pencils Down, 9 yaş ve üzeri herkes için, çocuklara da yetişkinlere de uygun bir oyundur.
 - Hesap, reklam, analiz, sohbet, konum ve takip yoktur. Kimsenin verisini satmayız veya paylaşmayız.
 - Kariyeriniz, altınlarınız ve ayarlarınız **cihazınızda** kalır.
 - Oyun çöker veya bir hatayla karşılaşırsa, hatayı düzeltebilmemiz için bir **çökme raporu**
@@ -31,7 +31,7 @@ Oyun, cihazınızda kendisine ait uygulama klasöründe şu dosyaları tutar:
 
 - kariyeriniz (ilerlemeniz, altınlarınız, eşyalarınız, mevcut kariyerdeki seçimleriniz) ve bunun
   bir yedeği;
-- tercihleriniz (ses, yazı boyutu, tema ve dil);
+- tercihleriniz (ses, tema, dil ve sınav adları);
 - satın alım kaydınız (bu cihazın satın aldıkları; böylece kariyeri sıfırlamak size bir satın alıma
   mal olmaz ve satın aldığınız altınlar sıfırlamadan sonra da korunur).
 
@@ -112,7 +112,7 @@ politikaları ve cihazınızdaki ayarlar kapsamında ayrıca toplayabilir.
 
 ## Çocuklar
 
-Pencils Down, 9 yaş ve üzeri çocuklar ve aileleri için yapılmıştır.
+Pencils Down, 9 yaş ve üzeri herkes için, çocuklara da yetişkinlere de uygun bir oyundur.
 
 - Çocuklar dahil hiç kimseden bilerek kişisel veri toplamayız. Oyunda hesap, oturum açma, sohbet,
   diğer oyuncularla bir şey yazma veya paylaşma yolu ve reklam yoktur.
